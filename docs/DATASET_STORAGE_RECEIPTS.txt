@@ -1,0 +1,20 @@
+Uploading file (webdev public): datasets/normalized/pincodes.json.gz (size: 1884562 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/public/pincodes.json_5e55396b.gz
+Uploading file (webdev public): datasets/normalized/ifsc.json.gz (size: 10379913 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/public/ifsc.json_9ad022b7.gz
+Uploading file (webdev public): datasets/source/IN.zip (size: 1743142 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/public/IN_9d403354.zip
+Uploading file (webdev public): datasets/source/ifsc-v2.0.62.tar.gz (size: 11634543 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/public/ifsc-v2.0.62.tar_2b97dc70.gz
+
+========== Upload Summary ==========
+[SUCCESS] datasets/normalized/pincodes.json.gz -> /manus-storage/public/pincodes.json_5e55396b.gz
+[SUCCESS] datasets/normalized/ifsc.json.gz -> /manus-storage/public/ifsc.json_9ad022b7.gz
+[SUCCESS] datasets/source/IN.zip -> /manus-storage/public/IN_9d403354.zip
+[SUCCESS] datasets/source/ifsc-v2.0.62.tar.gz -> /manus-storage/public/ifsc-v2.0.62.tar_2b97dc70.gz
+=====================================
+Total: 4, Success: 4, Failed: 0

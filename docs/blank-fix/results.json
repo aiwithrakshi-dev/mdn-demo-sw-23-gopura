@@ -1,0 +1,118 @@
+{
+  "target": "Actual managed Preview when GOPURA_PREVIEW_URL is supplied",
+  "generatedAt": "2026-12-04T11:25:33.212Z",
+  "results": [
+    {
+      "id": "desktop",
+      "status": "PASS",
+      "elapsedMs": 3852,
+      "state": {
+        "text": "Skip to content\nGopura.\nConnectors\nDocumentation\nStatus\nSign in\nTry the demo\n▰\nTHE MCP GATEWAY FOR INDIA\nPublic demo\nIndia's business\ntools for your\nAI agents.\nOne key.\n\nTen Indian business connectors. One secure MCP gat",
+        "appState": "ready",
+        "rootChildren": 3,
+        "width": 1440,
+        "viewport": 1440,
+        "fallbackVisible": false
+      },
+      "errors": []
+    },
+    {
+      "id": "blocked-storage",
+      "status": "PASS",
+      "elapsedMs": 3755,
+      "state": {
+        "text": "Skip to content\nGopura.\nConnectors\nDocumentation\nStatus\nSign in\nTry the demo\n▰\nTHE MCP GATEWAY FOR INDIA\nPublic demo\nIndia's business\ntools for your\nAI agents.\nOne key.\n\nTen Indian business connectors. One secure MCP gat",
+        "appState": "ready",
+        "rootChildren": 3,
+        "width": 1440,
+        "viewport": 1440,
+        "fallbackVisible": false
+      },
+      "errors": []
+    },
+    {
+      "id": "phone",
+      "status": "PASS",
+      "elapsedMs": 1747,
+      "state": {
+        "text": "Skip to content\nGopura.\nSign in\n▰\nTHE MCP GATEWAY FOR INDIA\nIndia's business\ntools for your\nAI agents.\nOne key.\n\nTen Indian business connectors. One secure MCP gateway. Give your agents the tools they need, not your secr",
+        "appState": "ready",
+        "rootChildren": 3,
+        "width": 360,
+        "viewport": 360,
+        "fallbackVisible": false
+      },
+      "errors": []
+    },
+    {
+      "id": "no-webgl",
+      "status": "PASS",
+      "elapsedMs": 1638,
+      "state": {
+        "text": "Skip to content\nGopura.\nConnectors\nDocumentation\nStatus\nSign in\nTry the demo\n▰\nTHE MCP GATEWAY FOR INDIA\nPublic demo\nIndia's business\ntools for your\nAI agents.\nOne key.\n\nTen Indian business connectors. One secure MCP gat",
+        "appState": "ready",
+        "rootChildren": 3,
+        "width": 1440,
+        "viewport": 1440,
+        "fallbackVisible": false
+      },
+      "errors": []
+    },
+    {
+      "id": "module-download-failure",
+      "status": "PASS",
+      "elapsedMs": 1385,
+      "state": {
+        "text": "Gopura\n·\nCatalogue\n·\nDocs\n·\nGuides\n·\nStatus\n·\nSign in\nIndia's business tools for your AI agents. One key.\n\nTen connectors. One scoped gateway. Encrypted credentials, redacted traces and no payments.\n\nTry the demo · Read ",
+        "appState": "failed",
+        "rootChildren": 0,
+        "width": 1440,
+        "viewport": 1440,
+        "fallbackVisible": true
+      },
+      "errors": []
+    },
+    {
+      "id": "javascript-disabled",
+      "status": "PASS",
+      "elapsedMs": 1031,
+      "state": {
+        "text": "Gopura\n·\nCatalogue\n·\nDocs\n·\nGuides\n·\nStatus\n·\nSign in\nIndia's business tools for your AI agents. One key.\n\nTen connectors. One scoped gateway. Encrypted credentials, redacted traces and no payments.\n\nTry the demo · Read ",
+        "appState": "static",
+        "rootChildren": 0,
+        "width": 1440,
+        "viewport": 1440,
+        "fallbackVisible": true
+      },
+      "errors": []
+    },
+    {
+      "id": "embedded-blocked-storage",
+      "status": "PASS",
+      "elapsedMs": 3606,
+      "state": {
+        "text": "Skip to content\nGopura.\nConnectors\nDocumentation\nStatus\nSign in\nTry the demo\n▰\nTHE MCP GATEWAY FOR INDIA\nPublic demo\nIndia's business\ntools for your\nAI agents.\nOne key.\n\nTen Indian business connectors. One secure MCP gat",
+        "appState": "ready",
+        "rootChildren": 3,
+        "width": 1424,
+        "viewport": 1424,
+        "fallbackVisible": false
+      },
+      "errors": []
+    },
+    {
+      "id": "slow-network",
+      "status": "PASS",
+      "elapsedMs": 26367,
+      "state": {
+        "text": "Skip to content\nGopura.\nConnectors\nDocumentation\nStatus\nSign in\nTry the demo\n▰\nTHE MCP GATEWAY FOR INDIA\nPublic demo\nIndia's business\ntools for your\nAI agents.\nOne key.\n\nTen Indian business connectors. One secure MCP gat",
+        "appState": "ready",
+        "rootChildren": 3,
+        "width": 1440,
+        "viewport": 1440,
+        "fallbackVisible": false
+      },
+      "errors": []
+    }
+  ]
+}

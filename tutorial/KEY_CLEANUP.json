@@ -1,0 +1,33 @@
+{
+  "scope": "Only this task date/prefix/name disposable tutorial toolsets; no seed or unrelated keys",
+  "fixtureToolsets": [
+    {
+      "id": 420001,
+      "slug": "tutorial-invoice-20261204103228"
+    },
+    {
+      "id": 390001,
+      "slug": "tutorial-invoice-20261204101915"
+    },
+    {
+      "id": 360001,
+      "slug": "tutorial-invoice-20261204100946"
+    },
+    {
+      "id": 330001,
+      "slug": "tutorial-invoice-20261204100026"
+    },
+    {
+      "id": 300001,
+      "slug": "tutorial-invoice-20261204095034"
+    },
+    {
+      "id": 270001,
+      "slug": "tutorial-invoice-20261204094611"
+    }
+  ],
+  "revoked": [],
+  "remainingActive": 0,
+  "status": "PASS",
+  "generatedAt": "2026-12-04T11:02:32.240Z"
+}

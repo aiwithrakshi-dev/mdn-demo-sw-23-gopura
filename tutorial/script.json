@@ -1,0 +1,527 @@
+{
+  "title": "Gopura current demonstration tutorial",
+  "metadata": {
+    "kind": "current-app-tutorial",
+    "releaseBoundary": "Separate from the original gated 100\u2013130 second product-film release; this is a guided demonstration of the current implementation.",
+    "credit": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+    "contact": "WhatsApp Contact: +91 8861 241984 \u2014 https://wa.me/918861241984",
+    "voice": "Warm Indian-English narration. Spell acronyms and numbers naturally. Do not describe this development implementation as production-ready.",
+    "captureRule": "Use fictional seeded data only. Mask or omit every password, key, bridge token, OAuth code, connection secret, and consent token in recorded frames.",
+    "appVersion": "tutorial-20261204"
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Start here: sign in safely",
+      "route": "/login",
+      "narration": "Welcome to Gopura, an India-focused gateway demonstration where agents get a scoped key and workspace credentials stay behind the gate. This is fictional seeded data, not a production release. On Sign in, choose the Owner demo chip, confirm the prefilled fictional email, and enter the shared demo password only in the local capture session. Submit the form and wait for Workspace overview. The banner reminds us that simulated connectors are labelled and no money moves.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Owner'})",
+          "description": "Select the fictional Navya Agents Owner demo; do not show the password in the frame."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Password')",
+          "description": "Fill the shared fictional demo password and immediately mask the field or crop it from capture."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Sign in/})",
+          "description": "Submit sign-in and wait for the /app overview to settle."
+        },
+        {
+          "action": "assert",
+          "selector": "getByText('Demo workspace')",
+          "description": "Show the current-demo banner and the no-money-moves boundary."
+        }
+      ],
+      "start": 0.0,
+      "duration": 27.9,
+      "spokenTranscript": "Welcome to Gopura, an India-focused gateway demonstration where agents get a scoped key and workspace credentials stay behind the gate. This is fictional seeded data, not a production release. On sign-in, choose the Owner Demo chip. Confirm the prefilled fictional email and enter the shared demo password only in the local capture session. Submit the form and wait for workspace overview. The banner reminds us that simulated connectors are labeled and no money moves."
+    },
+    {
+      "id": "02",
+      "title": "Six roles, two workspaces",
+      "route": "/app",
+      "narration": "The seed contains six fictional accounts: Owner, Admin, Developer, Analyst, Mysuru owner, and Platform admin. Navya Agents is the Builder workspace; Mysuru Exports is the Free workspace. Each account can access only its permitted workspace. To inspect Mysuru, sign out and choose the Mysuru owner demo account, then sign in again. Notice that its overview is different. Return to the Navya Owner for the next tasks. The environment selector is a viewing choice in this console. Analysts can inspect permitted metadata, but cannot run gateway calls.",
+      "visualSteps": [
+        {
+          "action": "login",
+          "selector": "Mysuru owner demo chip",
+          "description": "Sign out of Navya and sign in with the separate Mysuru owner account; never switch into an unauthorized tenant."
+        },
+        {
+          "action": "login",
+          "selector": "Owner demo chip",
+          "description": "Sign out of Mysuru and return to Navya Owner."
+        },
+        {
+          "action": "selectOption",
+          "selector": "getByLabel('Environment')",
+          "description": "Choose Test to make the demonstration boundary visible; do not imply this changes backend mode."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Your account'})",
+          "description": "Open the Account settings view and show the current role without exposing credentials."
+        }
+      ],
+      "start": 27.9,
+      "duration": 37.06666666666667,
+      "spokenTranscript": "The seat contains six fictional accounts: owner, admin, developer, analyst, Mysuru owner, and platform admin. Navya Agents is the builder workspace. Mysuru Exports is the free workspace. Each account can access only its permitted workspace. To inspect Mysuru, sign out and choose the Mysuru owner demo account, then sign in again. Notice that its overview is different. Return to the Navya owner for the next tasks. The environment selector is a viewing choice in this console. Analysts can inspect permitted metadata but cannot run gateway calls."
+    },
+    {
+      "id": "03",
+      "title": "Catalogue: open data versus simulated",
+      "route": "/catalog",
+      "narration": "Before building an agent, browse the public catalogue. Search for H S N, filter to Open data, and open hsn_search. The sample returns software and portable-computer rows, with a source label and no tax rates. Now filter to Simulated and open a U P I tool: its contract says that no money moves. Public Try it is deliberately limited to read-only open-data tools, so use pincode_lookup with the five six zero zero zero one input and show the returned downloaded-source directory row. Modes are labels, not provider promises.",
+      "visualSteps": [
+        {
+          "action": "fill",
+          "selector": "getByPlaceholder('Search tools or connectors')",
+          "description": "Search HSN and show the filtered HSN connector rows."
+        },
+        {
+          "action": "selectOption",
+          "selector": "getByLabel('Filter by data mode')",
+          "description": "Select Open data and keep the filter visible in the frame."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: /hsn_search/})",
+          "description": "Open the HSN sample contract and verify that the detail says tax rates are not included."
+        },
+        {
+          "action": "fill",
+          "selector": "getByPlaceholder('Search tools or connectors')",
+          "description": "Replace the search with pincode_lookup and open its public detail."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Run tool/})",
+          "description": "Run the prefilled read-only open-data example and capture the response, source, and sample-dataset label."
+        }
+      ],
+      "start": 64.96666666666667,
+      "duration": 37.06666666666667,
+      "spokenTranscript": "Before building an agent, browse the public catalog. Search for HSN, filter to open data, and open HSN search. The sample returns software and, uh, portable computer rows with a source label and no tax rates. Now, filter to simulated and open a UPI tool. Its contract says that no money moves. Public try it is, uh, deliberately limited to read-only open data tools. So use, uh, pin code lookup with the five six zero zero zero one input and show the returned downloaded source directory row. Modes are labels, not provider promises."
+    },
+    {
+      "id": "04",
+      "title": "Build, version, and restore a toolset",
+      "route": "/app/toolsets",
+      "narration": "A toolset is the smallest useful agent boundary. Choose Build a toolset and create a disposable tutorial invoice toolset with its own unique slug. Select only read tools, such as G S T validation, P A N validation, pincode lookup, I F S C lookup and H S N search. Save, open Configure toolset, and inspect its scoped M C P endpoint. Edit the selection once so a configuration snapshot appears. Version history contains configuration, not credentials. Use Restore to review a saved version before confirming a change.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Toolsets'})",
+          "description": "Open the workspace toolset list."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Build a toolset/})",
+          "description": "Open the builder modal."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Toolset name')",
+          "description": "Enter a disposable Tutorial invoice checker name."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Endpoint slug')",
+          "description": "Use a unique tutorial-invoice slug, not the existing invoice-checker slug."
+        },
+        {
+          "action": "check",
+          "selector": "getByText('pincode_lookup').locator('..').getByRole('checkbox')",
+          "description": "Select a real catalogue tool; repeat for the read-only invoice sample set."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Save toolset'})",
+          "description": "Save and open the resulting toolset detail."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: /Configure toolset/})",
+          "description": "Open the detail route and show the scoped endpoint and version history."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Restore'})",
+          "description": "Open the confirmation for a saved read-only version; do not restore a production configuration during capture."
+        }
+      ],
+      "start": 102.03333333333333,
+      "duration": 35.766666666666666,
+      "spokenTranscript": "A toolset is the smallest useful agent boundary. Choose Build a toolset and create a disposable tutorial invoice toolset with its own unique slug. Select only read tools such as GST validation, PAN validation, PIN code lookup, IFSC lookup, and HSN search. Save, open Configure toolset and inspect its scoped MCP endpoint. Edit the selection once, so a configuration snapshot appears. Version history contains configuration, not credentials. Use Restore to review a saved version before confirming a change."
+    },
+    {
+      "id": "05",
+      "title": "One-time keys, scopes, and OAuth discovery",
+      "route": "/app/keys",
+      "narration": "Create a Test gateway key for the Invoice checker toolset. Leave expiry empty for this short demo, keep tools:read, and submit the password step-up only when the form requires it. The secret appears once: copy it into a masked environment variable, never into a URL or screenshot. After closing, only the prefix and last four characters remain. Revoke the key at the end of the exercise. For client-led access, the public O Auth discovery documents point to registration, authorization, and token endpoints; the browser consent page shows the requested toolset and scopes before approval.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Gateway keys'})",
+          "description": "Open the key list and keep the write-only notice visible."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Create a key/})",
+          "description": "Open Create a gateway key."
+        },
+        {
+          "action": "selectOption",
+          "selector": "getByLabel('Environment')",
+          "description": "Keep Test selected."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Create key'})",
+          "description": "Create the test key and immediately mask the one-time secret in the recording."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'I saved it'})",
+          "description": "Close the one-time display only after storing the secret outside the capture."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Revoke'})",
+          "description": "Open revoke confirmation; confirm only after the agent demonstration is complete."
+        },
+        {
+          "action": "goto",
+          "selector": "page",
+          "description": "Inspect /.well-known/oauth-protected-resource and /.well-known/oauth-authorization-server with a redacted client request; do not show codes or tokens."
+        }
+      ],
+      "start": 137.8,
+      "duration": 39.86666666666667,
+      "spokenTranscript": "Create a test gateway key for the tutorial invoice tool set. Leave expiry empty for this short demo. Keep tools read and submit the password step up only when the form requires it. The secret appears once. Copy it into a masked environment variable, never into a URL or screenshot. After closing, only the prefix and last four characters remain. Revoke the key at the end of the exercise. For, uh, client-led access, the public OAuth discovery documents point to registration, authorization, and token endpoints. The browser consent page shows the requested, uh, tool set and scopes before approval."
+    },
+    {
+      "id": "06",
+      "title": "Encrypted connections and the Tally bridge",
+      "route": "/app/connections",
+      "narration": "Owners and Admins can add a connection. Choose a connector, give it a fictional label, enter a throwaway secret and password, and submit; the interface shows only a masked suffix afterwards. In this implementation, adding a vault credential does not make credential-dependent providers live. Tally is the separate outbound bridge: issue its once-only token through the password-step-up endpoint, start the fictional fake XML service, and run the bridge client from the machine near Tally. Only companies, ledgers, balances, vouchers, and stock reads are allowlisted.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Connections'})",
+          "description": "Open the encrypted connections view and Tally bridge panel."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Add connection/})",
+          "description": "Open the add-connection modal."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Connection label')",
+          "description": "Enter a fictional label such as Demo accounting; never use a real credential."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Write-only secret')",
+          "description": "Fill a throwaway secret and crop or mask the password field before capture."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Save'})",
+          "description": "Save and show the masked suffix plus Simulated badge."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: /Bridge setup/})",
+          "description": "Open the documented bridge boundary without claiming a live TallyPrime installation."
+        }
+      ],
+      "start": 177.66666666666669,
+      "duration": 35.9,
+      "spokenTranscript": "Owners and admins can add a connection, choose a connector, give it a fictional label, enter a throwaway secret and password, and submit. The interface shows only a masked suffix afterwards. In this implementation, adding a vault credential does not make credential-dependent providers live. Tally is the separate outbound bridge. Issue its once-only token through the password step-up endpoint, start the fictional fake XML service, and run the bridge client from the machine near Tally. Only companies, ledgers, balances, vouchers, and stock reads are allowlisted"
+    },
+    {
+      "id": "07",
+      "title": "End-user consent and revoke",
+      "route": "/app/end-users",
+      "narration": "Document access belongs to the end user, not just the workspace. Add a fictional person with an external ID; the note explicitly says that creation grants no access. Create a single-use connect link and open it in a clean browser context. The person reviews the purpose and document scopes, checks the requested items, and approves access. Return to End users, confirm the consent status, then choose Revoke consent. This is a real consent interaction in the demo, while the DigiLocker result remains clearly simulated.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'End users'})",
+          "description": "Open the end-user table."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Add end user/})",
+          "description": "Open the add-end-user form."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Display name')",
+          "description": "Enter a fictional display name."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('External ID')",
+          "description": "Enter a fictional ID such as eu_demo_01."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Save'})",
+          "description": "Save the person and show the not-consented state."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Create connect link'})",
+          "description": "Create the link and open it in a separate context with the token hidden from the frame."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Approve access'})",
+          "description": "Approve the displayed purpose and scopes, then return to revoke consent."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Revoke consent'})",
+          "description": "Revoke the end-user consent and show the changed status."
+        }
+      ],
+      "start": 213.5666666666667,
+      "duration": 31.966666666666665,
+      "spokenTranscript": "Document access belongs to the end user, not just the workspace. Add a fictional person with an external ID. The note explicitly says that creation grants no access. Create a single-use connect link and open it in a clean browser context. The person reviews the purpose and document scopes, checks the requested items, and approves access. Return to end users, confirm the consent status, then choose Revoke Consent. This is a real consent interaction in the demo, while the Digi Locker result remains clearly simulated"
+    },
+    {
+      "id": "08",
+      "title": "Run a real playground lookup",
+      "route": "/app/playground",
+      "narration": "The authenticated Playground runs through the gateway pipeline rather than the public Try it shortcut. Select Invoice checker, choose pincode_lookup, keep the example five six zero zero zero one input, and run the tool. The response shows the returned directory data, mode, units, and Logged state. Change to H S N search for a second lookup if needed, but keep the output labelled as a bundled sample. Analysts can inspect schemas here, while Developer, Admin, or Owner access is required to run calls.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Playground'})",
+          "description": "Open the authenticated REST gateway playground."
+        },
+        {
+          "action": "selectOption",
+          "selector": "getByLabel('Toolset')",
+          "description": "Choose Invoice checker."
+        },
+        {
+          "action": "selectOption",
+          "selector": "getByLabel('Tool')",
+          "description": "Choose pincode_lookup."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Use example'})",
+          "description": "Load the valid sample input into Input JSON."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Run tool'})",
+          "description": "Run the call and wait for Response, units, mode, and Logged to appear."
+        },
+        {
+          "action": "assert",
+          "selector": "getByText('Logged')",
+          "description": "Confirm the result is recorded for the logs chapter."
+        }
+      ],
+      "start": 245.53333333333336,
+      "duration": 36.3,
+      "spokenTranscript": "The authenticated playground runs through the gateway pipeline rather than the public, uh, try it shortcut. Uh, select the tutorial invoice toolset, choose pin code lookup, uh, keep the example five six zero zero zero one input and run the tool. Uh, the response shows the returned directory data, mode, units, and, uh, logged state. Change to HSN search for a second lookup if needed, but keep the output labeled as a bundled sample. Analysts can inspect schemas here while developer, admin, or owner access is required to run calls."
+    },
+    {
+      "id": "09",
+      "title": "Redacted logs and a trace",
+      "route": "/app/logs",
+      "narration": "Every request, including a refusal, is recorded in Call logs. Search for pincode_lookup, open the newest call, and read its outcome, units, latency, transport, and Through the gate stages. Workspace members with payload access see redacted request and response values; Analysts see metadata only. Replay is available from the trace, but the important boundary is earlier: sensitive values are masked before database storage. The trace is evidence of the current run, not a performance certification.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Call logs'})",
+          "description": "Open the call log table after the playground run."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Search call logs')",
+          "description": "Search pincode_lookup."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: /pincode_lookup/}).first()",
+          "description": "Open the matching call trace."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Replay trace/})",
+          "description": "Replay the visual trace stages without changing the stored call."
+        },
+        {
+          "action": "assert",
+          "selector": "getByText('Redacted request and response')",
+          "description": "Show the redacted payload panel and the masking note."
+        }
+      ],
+      "start": 281.83333333333337,
+      "duration": 31.0,
+      "spokenTranscript": "Every request, including a refusal, is recorded in call logs. Search for pin code lookup. Open the newest call and read its outcome, units, latency, transport, and through the gate stages. Workspace members with payload access see redacted request and response values. Analysts see metadata only. Replay is available from the trace, but the important boundary is earlier. Sensitive values are masked before database storage. The trace is evidence of the current run, not a performance certification."
+    },
+    {
+      "id": "10",
+      "title": "Usage and statement, not payments",
+      "route": "/app/usage",
+      "narration": "Usage is metering, not checkout. Open Usage and statements to see monthly units, calls, the admin-set plan, payload retention, and usage by tool. Open data uses one unit, simulated reads use three, simulated writes use five, and cache hits use zero. Download the CSV or PDF statement; both carry the plain sentence, Usage statement: no payment collected. This demo has no payment, bank, or U P I transfer path, and a plan is a quota assignment rather than a subscription.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Usage'})",
+          "description": "Open Usage & statements."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Export CSV'})",
+          "description": "Open the CSV statement in a new tab or download context without editing it."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: /Download PDF/})",
+          "description": "Open the PDF statement and capture only the no-payment heading and fictional workspace data."
+        },
+        {
+          "action": "assert",
+          "selector": "getByText('Usage statement: no payment collected')",
+          "description": "Keep the no-payment boundary visible in the UI before leaving the page."
+        }
+      ],
+      "start": 312.83333333333337,
+      "duration": 32.766666666666666,
+      "spokenTranscript": "Usage is metering, not checkout. Open usage and statements to see monthly units, calls, the admin set plan, payload retention, and usage by tool. Open data uses one unit. Simulated reads use three, simulated writes use five, and cache hits use zero. Download the CSV or PDF statement. Both carry the plain sentence: \"Usage statement. No payment collected.\" This demo has no payment, bank, or UPI transfer path, and a plan is a quota assignment rather than a subscription"
+    },
+    {
+      "id": "11",
+      "title": "Alerts, public status, and audit",
+      "route": "/app/alerts",
+      "narration": "Alerts collect quota, latency, connection-health, and key-expiry attention in one place. An Owner or Admin can create a fictional quota alert, then resolve it. The public Status page reads current connector health from the status API and does not fabricate historical uptime. Finally, Audit log records configuration and access changes such as creating a key or changing a toolset. Use Notifications from the bell to jump back to an alert. These are current signals, not an uptime promise.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Alerts'})",
+          "description": "Open Alerts."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Create alert/})",
+          "description": "Open the alert form."
+        },
+        {
+          "action": "fill",
+          "selector": "getByLabel('Alert message')",
+          "description": "Enter a fictional message such as Review test quota."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Save'})",
+          "description": "Save the alert and show its needs-attention state."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Resolve alert/})",
+          "description": "Resolve the created alert."
+        },
+        {
+          "action": "goto",
+          "selector": "page",
+          "description": "Open /status, click Refresh, then return to /app/audit and show the recorded audit event."
+        }
+      ],
+      "start": 345.6,
+      "duration": 31.833333333333332,
+      "spokenTranscript": "Alerts collect quota, latency, connection health, and key expiry attention in one place. An owner or admin can create a fictional quota alert, then resolve it. The public status page reads current connector health from the status API and does not fabricate historical uptime. Finally, audit log records configuration and access changes, such as creating a key or changing a toolset. Use notifications from the bell to jump back to an alert. These are current signals, not an uptime promise."
+    },
+    {
+      "id": "12",
+      "title": "Settings, team, and platform admin",
+      "route": "/app/settings",
+      "narration": "Settings separates workspace, team, redaction, retention, IP allowlist, data, and account. Owners and Admins can save workspace boundaries and invite a fictional teammate; the generated invitation link is a demo link and should be masked. The platform-admin account has a separate /admin console: Workspaces, Plans, Connectors, Datasets, Chaos controls, Watermark, Users, and System. Use System to inspect server-reported health and run a supported maintenance job. Chaos controls affect simulated connectors only.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Settings'})",
+          "description": "Open Settings on the Workspace tab."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('tab', {name: 'Team'})",
+          "description": "Show team members and Invite member."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Invite member/})",
+          "description": "Enter a fictional email and role; mask the generated invitation link."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Save'})",
+          "description": "Create the demo invitation and leave the token out of the capture."
+        },
+        {
+          "action": "goto",
+          "selector": "page",
+          "description": "Sign out and sign in with the fictional Platform admin chip, then open /admin/system."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: /Run integrity check/})",
+          "description": "Run one supported maintenance job and show its status row."
+        }
+      ],
+      "start": 377.43333333333334,
+      "duration": 39.43333333333333,
+      "spokenTranscript": "Settings separates workspace, team, redaction, retention, IP allowlist, data, and account. Owners and admins can save workspace boundaries and invite a fictional teammate. The generated invitation link is a demo link and should be masked. The platform admin account has a separate admin console. Workspaces, plans, connectors, datasets, chaos controls, watermark, users, and system. Use System to inspect server-reported health and run a supported maintenance job. Chaos controls affect simulated connectors only"
+    },
+    {
+      "id": "13",
+      "title": "Connect an MCP or REST client",
+      "route": "/docs",
+      "narration": "To finish, open Documentation and read the Quickstart. Keep the test key in an environment variable, never in a source file or U R L. The bundled demo agent takes your gateway address, the invoice checker toolset and that one-time key. The exact command is in the written guide. It uses the official M C P client, lists only scoped tools, and calls fixtures over M C P and REST. For REST, send a POST request to the selected tool's call endpoint with input in the body and the authorization bearer in a header. Replace placeholders with your actual gateway origin. Revoke temporary keys when finished. This tutorial shows the current demonstration, not a certified production release. Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four.",
+      "visualSteps": [
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Documentation'})",
+          "description": "Open the docs quickstart and MCP reference."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('link', {name: 'Quickstart'})",
+          "description": "Show the scoped endpoint configuration with the bearer placeholder, never a real key."
+        },
+        {
+          "action": "assert",
+          "selector": "getByText('POST /api/v1/tools/pincode_lookup/call')",
+          "description": "Show the REST reference and request-body shape."
+        },
+        {
+          "action": "goto",
+          "selector": "page",
+          "description": "Run the exact masked demo-agent command in a terminal capture and show tool count plus MCP and REST status without printing secrets."
+        },
+        {
+          "action": "click",
+          "selector": "getByRole('button', {name: 'Sign out'})",
+          "description": "End the tutorial session and revoke any temporary key or bridge token used for capture."
+        }
+      ],
+      "start": 416.8666666666667,
+      "duration": 48.1,
+      "spokenTranscript": "To finish, open documentation and read the quick start. Keep the test key in an environment variable, never in a source file or URL. The bundle demo agent takes your gateway address, the invoice checker toolset, and that one-time key. The exact command is in the written guide. It uses the official MCP client, lists only scoped tools, and calls fixtures over MCP and REST. For REST, send a POST request to the selected tool's call endpoint with input in the body and the authorization bearer in a header. Replace placeholders with your actual gateway origin. Revoke temporary keys when finished. This tutorial shows the current demonstration, not a certified production release. Designed and developed by MyDesignNexus. Contact us on WhatsApp at +91 8861 241984."
+    }
+  ]
+}

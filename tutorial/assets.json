@@ -1,0 +1,70 @@
+{
+  "appVersion": "tutorial-20261204",
+  "mp4_1080": "/manus-storage/public/gopura-complete-tutorial-1080p_40e20bc6.mp4",
+  "mp4_720": "/manus-storage/public/gopura-complete-tutorial-720p_8c51d644.mp4",
+  "poster": "/manus-storage/public/poster_31a8fa2a.webp",
+  "captions": "/manus-storage/public/captions.en_c4fe22e2.vtt",
+  "chapterTrack": "/manus-storage/public/chapters_e211ca6c.vtt",
+  "transcript": "/manus-storage/public/transcript_869378cf.md",
+  "narration": "/manus-storage/public/gopura-complete-tutorial-narration_a8738bc9.mp3",
+  "webm": "/manus-storage/public/gopura-complete-tutorial-1080p_234bbfa5.webm",
+  "chapters": [
+    {
+      "id": "01",
+      "path": "/manus-storage/public/01_c99f5719.mp4"
+    },
+    {
+      "id": "02",
+      "path": "/manus-storage/public/02_013f9584.mp4"
+    },
+    {
+      "id": "03",
+      "path": "/manus-storage/public/03_bbb08829.mp4"
+    },
+    {
+      "id": "04",
+      "path": "/manus-storage/public/04_cd663743.mp4"
+    },
+    {
+      "id": "05",
+      "path": "/manus-storage/public/05_10f693aa.mp4"
+    },
+    {
+      "id": "06",
+      "path": "/manus-storage/public/06_a11a5c6b.mp4"
+    },
+    {
+      "id": "07",
+      "path": "/manus-storage/public/07_f90c3321.mp4"
+    },
+    {
+      "id": "08",
+      "path": "/manus-storage/public/08_a87ec1dd.mp4"
+    },
+    {
+      "id": "09",
+      "path": "/manus-storage/public/09_1ba50936.mp4"
+    },
+    {
+      "id": "10",
+      "path": "/manus-storage/public/10_13c2faea.mp4"
+    },
+    {
+      "id": "11",
+      "path": "/manus-storage/public/11_d15352ca.mp4"
+    },
+    {
+      "id": "12",
+      "path": "/manus-storage/public/12_fa3c2dd0.mp4"
+    },
+    {
+      "id": "13",
+      "path": "/manus-storage/public/13_2a203c15.mp4"
+    }
+  ],
+  "sourceBundle": {
+    "path": "/manus-storage/public/gopura-complete-tutorial-assets_b52d4a45.zip",
+    "bytes": 175151114,
+    "sha256": "489eb8e1456b446a7afa29aedfe912fdcf1ef28f71411c36dfac7bbc35ebfe14"
+  }
+}

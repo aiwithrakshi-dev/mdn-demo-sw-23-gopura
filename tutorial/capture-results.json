@@ -1,0 +1,1228 @@
+{
+  "runStarted": "2026-12-04T10:19:15.930Z",
+  "runFinished": "2026-12-04T10:28:16.116Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "viewport": "1440x934",
+  "colorScheme": "dark",
+  "reducedMotion": "reduce",
+  "fixture": {
+    "name": "Tutorial invoice checker",
+    "slug": "tutorial-invoice-20261204101915",
+    "endUser": "Tutorial end user 20261204101915",
+    "externalId": "tutorial-eu-20261204101915",
+    "connection": "Tutorial accounting 20261204101915",
+    "alert": "Review tutorial quota 20261204101915"
+  },
+  "secretPolicy": "Secrets were held in memory only, never persisted, logged, or included in results; recorded DOM secret displays were masked before paint.",
+  "verifiedChapters": 13,
+  "partialChapters": 0,
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Start here: sign in safely",
+      "startedAt": "2026-12-04T10:19:16.075Z",
+      "durationMs": 34005,
+      "video": "tutorial/raw/01.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/login",
+          "ms": 1226,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Owner demo chip",
+          "ms": 111,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Password (masked field)",
+          "ms": 22,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign in",
+          "ms": 67,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Demo workspace banner",
+          "ms": 15,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "No-money-moves boundary",
+          "ms": 2845,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 17754,
+      "videoBytes": 3369117,
+      "finishedAt": "2026-12-04T10:19:50.080Z"
+    },
+    {
+      "id": "02",
+      "title": "Six roles, two workspaces",
+      "startedAt": "2026-12-04T10:19:50.116Z",
+      "durationMs": 41808,
+      "video": "tutorial/raw/02.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app overview",
+          "ms": 4608,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Environment: Test",
+          "ms": 20,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign out Navya owner",
+          "ms": 75,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Mysuru owner demo chip",
+          "ms": 127,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Password (masked field)",
+          "ms": 19,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign in",
+          "ms": 67,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign out Mysuru owner",
+          "ms": 26,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Owner demo chip",
+          "ms": 73,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Password (masked field)",
+          "ms": 12,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign in",
+          "ms": 70,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Environment: Test",
+          "ms": 13,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Your account",
+          "ms": 152,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Owner sees only Navya Agents workspace",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Mysuru owner isolated workspace list",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Navya owner restored after Mysuru session",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Account settings",
+          "ms": 33,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 17793,
+      "videoBytes": 3659031,
+      "finishedAt": "2026-12-04T10:20:31.924Z"
+    },
+    {
+      "id": "03",
+      "title": "Catalogue: open data versus simulated",
+      "startedAt": "2026-12-04T10:20:31.965Z",
+      "durationMs": 44735,
+      "video": "tutorial/raw/03.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/catalog",
+          "ms": 1318,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Catalogue search HSN",
+          "ms": 66,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Filter: Open data",
+          "ms": 39,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Open hsn_search detail",
+          "ms": 82,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/catalog simulated filter",
+          "ms": 1066,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Catalogue search UPI",
+          "ms": 60,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Filter: Simulated",
+          "ms": 39,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/catalog for pincode lookup",
+          "ms": 1006,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Catalogue search pincode_lookup",
+          "ms": 52,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Filter: Open data",
+          "ms": 32,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Open pincode_lookup detail",
+          "ms": 76,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Run public pincode_lookup",
+          "ms": 41,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "HSN detail tax boundary",
+          "ms": 64,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Simulated filter selected",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Public read-only Try it control",
+          "ms": 90,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Pincode response/sample input",
+          "ms": 5,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 27612,
+      "videoBytes": 4499034,
+      "finishedAt": "2026-12-04T10:21:16.700Z"
+    },
+    {
+      "id": "04",
+      "title": "Build, version, and restore a toolset",
+      "startedAt": "2026-12-04T10:32:34.513Z",
+      "durationMs": 41274,
+      "video": "tutorial/raw/04.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/toolsets",
+          "ms": 3822,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Build a toolset",
+          "ms": 282,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Toolset name",
+          "ms": 159,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Endpoint slug",
+          "ms": 138,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Select gst_validate_gstin",
+          "ms": 177,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Select pan_validate",
+          "ms": 157,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Select pincode_lookup",
+          "ms": 149,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Select ifsc_validate",
+          "ms": 143,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Select hsn_search",
+          "ms": 149,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Save toolset",
+          "ms": 149,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/app/toolsets after create",
+          "ms": 3622,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Configure tutorial toolset",
+          "ms": 46,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Edit toolset",
+          "ms": 168,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Edit tool selection",
+          "ms": 134,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Save toolset changes",
+          "ms": 100,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Open restore confirmation",
+          "ms": 115,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Cancel restore",
+          "ms": 123,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Created tutorial toolset",
+          "ms": 35,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Version history",
+          "ms": 1330,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Credential exclusion note",
+          "ms": 4,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Configuration snapshot count",
+          "ms": 6,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Restore confirmation",
+          "ms": 5,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 18232,
+      "videoBytes": 4855369,
+      "finishedAt": "2026-12-04T10:33:15.787Z",
+      "fixture": {
+        "name": "Tutorial invoice checker",
+        "slug": "tutorial-invoice-20261204103228",
+        "endUser": "Tutorial end user 20261204103228",
+        "externalId": "tutorial-eu-20261204103228",
+        "connection": "Tutorial accounting 20261204103228",
+        "alert": "Review tutorial quota 20261204103228"
+      }
+    },
+    {
+      "id": "05",
+      "title": "One-time keys, scopes, and OAuth discovery",
+      "startedAt": "2026-12-04T10:21:58.056Z",
+      "durationMs": 48313,
+      "video": "tutorial/raw/05.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/keys",
+          "ms": 3809,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Create a key",
+          "ms": 252,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Key toolset: tutorial invoice checker",
+          "ms": 179,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Key environment: Test",
+          "ms": 149,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Create key submit",
+          "ms": 153,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Close one-time key display",
+          "ms": 215,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Write-only key notice",
+          "ms": 45,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "One-time key display (masked)",
+          "ms": 116,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Scoped key retained in memory for chapter 13 client proof",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "OAuth discovery documents HTTP 200",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 26481,
+      "videoBytes": 5753320,
+      "finishedAt": "2026-12-04T10:22:46.369Z"
+    },
+    {
+      "id": "06",
+      "title": "Encrypted connections and the Tally bridge",
+      "startedAt": "2026-12-04T10:22:46.402Z",
+      "durationMs": 40907,
+      "video": "tutorial/raw/06.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/connections",
+          "ms": 4607,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Add connection",
+          "ms": 157,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Connection label",
+          "ms": 77,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Write-only secret (masked)",
+          "ms": 69,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Connection password (masked)",
+          "ms": 66,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Save encrypted connection",
+          "ms": 100,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Delete temporary connection",
+          "ms": 116,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Confirm temporary connection deletion",
+          "ms": 83,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Tally bridge panel",
+          "ms": 35,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Saved connection label",
+          "ms": 1312,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Simulated connection badge",
+          "ms": 5,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 20200,
+      "videoBytes": 4141368,
+      "finishedAt": "2026-12-04T10:23:27.309Z"
+    },
+    {
+      "id": "07",
+      "title": "End-user consent and revoke",
+      "startedAt": "2026-12-04T10:23:27.350Z",
+      "durationMs": 34260,
+      "video": "tutorial/raw/07.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/end-users",
+          "ms": 4605,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Add end user",
+          "ms": 232,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "End-user display name",
+          "ms": 115,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "End-user external ID",
+          "ms": 107,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Save end user",
+          "ms": 149,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Create single-use connect link",
+          "ms": 39,
+          "ok": true
+        },
+        {
+          "action": "check",
+          "target": "Requested document scopes",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Approve access",
+          "ms": 54,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Revoke consent",
+          "ms": 57,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Created end user",
+          "ms": 2884,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Consent review page",
+          "ms": 37,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Consent recorded status",
+          "ms": 787,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Consent revoked status",
+          "ms": 9,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 7503,
+      "videoBytes": 4463229,
+      "finishedAt": "2026-12-04T10:24:01.610Z"
+    },
+    {
+      "id": "08",
+      "title": "Run a real playground lookup",
+      "startedAt": "2026-12-04T10:24:01.646Z",
+      "durationMs": 43128,
+      "video": "tutorial/raw/08.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/playground",
+          "ms": 3568,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Playground toolset",
+          "ms": 46,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Playground tool: pincode_lookup",
+          "ms": 49,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Use pincode example",
+          "ms": 113,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Run gateway tool",
+          "ms": 92,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Logged result tag",
+          "ms": 1799,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Pincode result",
+          "ms": 9,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 24695,
+      "videoBytes": 4179259,
+      "finishedAt": "2026-12-04T10:24:44.774Z"
+    },
+    {
+      "id": "09",
+      "title": "Redacted logs and a trace",
+      "startedAt": "2026-12-04T10:24:44.811Z",
+      "durationMs": 37315,
+      "video": "tutorial/raw/09.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/logs",
+          "ms": 3968,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Search call logs",
+          "ms": 120,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Open newest pincode_lookup trace",
+          "ms": 59,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Replay trace",
+          "ms": 34,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Trace stages",
+          "ms": 1022,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Redacted payload panel",
+          "ms": 7,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Redaction storage note",
+          "ms": 4,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 22562,
+      "videoBytes": 3422795,
+      "finishedAt": "2026-12-04T10:25:22.126Z"
+    },
+    {
+      "id": "10",
+      "title": "Usage and statement, not payments",
+      "startedAt": "2026-12-04T10:25:22.167Z",
+      "durationMs": 40766,
+      "video": "tutorial/raw/10.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/usage",
+          "ms": 4613,
+          "ok": true
+        },
+        {
+          "action": "download",
+          "target": "Export CSV statement",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "download",
+          "target": "Download PDF statement",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "No-payment usage statement",
+          "ms": 37,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 22495,
+      "videoBytes": 4140398,
+      "finishedAt": "2026-12-04T10:26:02.933Z"
+    },
+    {
+      "id": "11",
+      "title": "Alerts, public status, and audit",
+      "startedAt": "2026-12-04T10:26:02.969Z",
+      "durationMs": 35880,
+      "video": "tutorial/raw/11.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/alerts",
+          "ms": 3568,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Create alert",
+          "ms": 185,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Alert message",
+          "ms": 67,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Save alert",
+          "ms": 103,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Resolve alert",
+          "ms": 20,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/status",
+          "ms": 1211,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Refresh public status",
+          "ms": 27,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/app/audit",
+          "ms": 3762,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Created alert",
+          "ms": 2862,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Resolved alert status",
+          "ms": 2801,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Public connector status",
+          "ms": 20,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Audit log",
+          "ms": 35,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 12403,
+      "videoBytes": 3213839,
+      "finishedAt": "2026-12-04T10:26:38.849Z"
+    },
+    {
+      "id": "12",
+      "title": "Settings, team, and platform admin",
+      "startedAt": "2026-12-04T10:26:38.883Z",
+      "durationMs": 44374,
+      "video": "tutorial/raw/12.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/app/settings",
+          "ms": 3492,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Settings Team tab",
+          "ms": 90,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Invite member",
+          "ms": 148,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Fictional invite email",
+          "ms": 61,
+          "ok": true
+        },
+        {
+          "action": "select",
+          "target": "Invite role: developer",
+          "ms": 62,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Create demo invitation",
+          "ms": 88,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Close invitation modal",
+          "ms": 89,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign out owner",
+          "ms": 28,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Platform admin demo chip",
+          "ms": 124,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Password (masked field)",
+          "ms": 18,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign in",
+          "ms": 60,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/admin/system",
+          "ms": 3665,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Run integrity check",
+          "ms": 83,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Workspace team",
+          "ms": 6,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Masked demo invitation note",
+          "ms": 45,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Platform runtime and vault",
+          "ms": 33,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Integrity job row",
+          "ms": 6,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 20304,
+      "videoBytes": 4279114,
+      "finishedAt": "2026-12-04T10:27:23.257Z"
+    },
+    {
+      "id": "13",
+      "title": "Connect an MCP or REST client",
+      "startedAt": "2026-12-04T10:27:23.305Z",
+      "durationMs": 52752,
+      "video": "tutorial/raw/13.webm",
+      "actions": [
+        {
+          "action": "goto",
+          "target": "/docs",
+          "ms": 1390,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/login for scoped client proof",
+          "ms": 751,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Owner demo chip",
+          "ms": 95,
+          "ok": true
+        },
+        {
+          "action": "fill",
+          "target": "Password (masked field)",
+          "ms": 21,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign in",
+          "ms": 69,
+          "ok": true
+        },
+        {
+          "action": "mcp_connect",
+          "target": "Official MCP handshake and tools/list (secret held in memory)",
+          "ms": 2227,
+          "ok": true
+        },
+        {
+          "action": "mcp_call",
+          "target": "MCP pincode_lookup call",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "rest_call",
+          "target": "REST pincode_lookup call (Authorization header; key not logged)",
+          "ms": 3512,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/app/keys for final temporary-key cleanup",
+          "ms": 4613,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Revoke temporary client key",
+          "ms": 213,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Confirm temporary client-key revocation",
+          "ms": 182,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/docs after actual MCP/REST proof",
+          "ms": 1001,
+          "ok": true
+        },
+        {
+          "action": "goto",
+          "target": "/app/settings Account for final sign out",
+          "ms": 3197,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Account settings",
+          "ms": 93,
+          "ok": true
+        },
+        {
+          "action": "click",
+          "target": "Sign out",
+          "ms": 58,
+          "ok": true
+        }
+      ],
+      "assertions": [
+        {
+          "action": "assert",
+          "target": "Documentation Quickstart",
+          "ms": 44,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "REST pincode endpoint",
+          "ms": 10,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Masked bearer placeholder",
+          "ms": 13,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "MCP reference",
+          "ms": 12,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "MCP scoped tools listed (4)",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "REST pincode_lookup returned data",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Temporary client key revoked",
+          "ms": 10,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Documentation retained after actual proof",
+          "ms": 38,
+          "ok": true
+        },
+        {
+          "action": "assert",
+          "target": "Tutorial session ended at login",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "unsupported": [],
+      "status": "verified",
+      "holdMs": 19413,
+      "videoBytes": 6547899,
+      "finishedAt": "2026-12-04T10:28:16.057Z"
+    }
+  ],
+  "repairFinished": "2026-12-04T10:33:15.816Z"
+}

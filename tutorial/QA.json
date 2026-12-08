@@ -1,0 +1,502 @@
+{
+  "scope": "Current demonstration tutorial only; not original product-film strict sync or full production acceptance",
+  "checks": [
+    {
+      "name": "real action capture",
+      "pass": true,
+      "actual": {
+        "verified": 13,
+        "partial": 0
+      }
+    },
+    {
+      "name": "chapter count",
+      "pass": true,
+      "actual": 13
+    },
+    {
+      "name": "gopura-complete-tutorial-1080p.mp4 streams",
+      "pass": true,
+      "actual": {
+        "video": "h264",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": "30/1",
+        "audio": "aac",
+        "sampleRate": "48000",
+        "duration": "467.988000",
+        "bytes": 20724342
+      }
+    },
+    {
+      "name": "gopura-complete-tutorial-1080p.mp4 complete decode",
+      "pass": true,
+      "actual": "full decode"
+    },
+    {
+      "name": "gopura-complete-tutorial-720p.mp4 streams",
+      "pass": true,
+      "actual": {
+        "video": "h264",
+        "dimensions": [
+          1280,
+          720
+        ],
+        "fps": "30/1",
+        "audio": "aac",
+        "sampleRate": "48000",
+        "duration": "468.000000",
+        "bytes": 15565282
+      }
+    },
+    {
+      "name": "gopura-complete-tutorial-720p.mp4 complete decode",
+      "pass": true,
+      "actual": "full decode"
+    },
+    {
+      "name": "sanitized WebM streams",
+      "pass": true,
+      "actual": {
+        "video": "vp9",
+        "audio": "opus",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "bytes": 27334595
+      }
+    },
+    {
+      "name": "sanitized WebM complete decode",
+      "pass": true,
+      "actual": "full decode"
+    },
+    {
+      "name": "chapter 01 clip",
+      "pass": true,
+      "actual": {
+        "duration": "30.921333",
+        "bytes": 1220189
+      }
+    },
+    {
+      "name": "chapter 01 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Start here: sign in safely",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 02 clip",
+      "pass": true,
+      "actual": {
+        "duration": "40.088000",
+        "bytes": 1624546
+      }
+    },
+    {
+      "name": "chapter 02 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Six roles, two workspaces",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 03 clip",
+      "pass": true,
+      "actual": {
+        "duration": "40.088000",
+        "bytes": 1831514
+      }
+    },
+    {
+      "name": "chapter 03 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Catalogue: open data versus simulated",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 04 clip",
+      "pass": true,
+      "actual": {
+        "duration": "38.788000",
+        "bytes": 1715891
+      }
+    },
+    {
+      "name": "chapter 04 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Build, version, and restore a toolset",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 05 clip",
+      "pass": true,
+      "actual": {
+        "duration": "42.888000",
+        "bytes": 1815888
+      }
+    },
+    {
+      "name": "chapter 05 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: One-time keys, scopes, and OAuth discovery",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 06 clip",
+      "pass": true,
+      "actual": {
+        "duration": "38.921333",
+        "bytes": 1656969
+      }
+    },
+    {
+      "name": "chapter 06 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Encrypted connections and the Tally bridge",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 07 clip",
+      "pass": true,
+      "actual": {
+        "duration": "34.988000",
+        "bytes": 1585681
+      }
+    },
+    {
+      "name": "chapter 07 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: End-user consent and revoke",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 08 clip",
+      "pass": true,
+      "actual": {
+        "duration": "39.321333",
+        "bytes": 1470584
+      }
+    },
+    {
+      "name": "chapter 08 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Run a real playground lookup",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 09 clip",
+      "pass": true,
+      "actual": {
+        "duration": "34.021333",
+        "bytes": 1294036
+      }
+    },
+    {
+      "name": "chapter 09 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Redacted logs and a trace",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 10 clip",
+      "pass": true,
+      "actual": {
+        "duration": "35.788000",
+        "bytes": 1308567
+      }
+    },
+    {
+      "name": "chapter 10 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Usage and statement, not payments",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 11 clip",
+      "pass": true,
+      "actual": {
+        "duration": "34.854667",
+        "bytes": 1356465
+      }
+    },
+    {
+      "name": "chapter 11 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Alerts, public status, and audit",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 12 clip",
+      "pass": true,
+      "actual": {
+        "duration": "42.454667",
+        "bytes": 1691918
+      }
+    },
+    {
+      "name": "chapter 12 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Settings, team, and platform admin",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "chapter 13 clip",
+      "pass": true,
+      "actual": {
+        "duration": "51.121333",
+        "bytes": 2409185
+      }
+    },
+    {
+      "name": "chapter 13 attribution metadata",
+      "pass": true,
+      "actual": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Gopura tutorial: Connect an MCP or REST client",
+        "artist": "mydesignnexus",
+        "encoder": "Lavf60.16.100",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    {
+      "name": "English captions",
+      "pass": true,
+      "actual": {
+        "cues": 130,
+        "timing": "Measured sentences, not certified word-level sync"
+      }
+    },
+    {
+      "name": "chapter track",
+      "pass": true,
+      "actual": 13
+    },
+    {
+      "name": "master loudness",
+      "pass": true,
+      "actual": {
+        "input_i": "-16.69",
+        "input_tp": "-2.56",
+        "input_lra": "2.50",
+        "input_thresh": "-27.15",
+        "output_i": "-16.57",
+        "output_tp": "-2.41",
+        "output_lra": "2.60",
+        "output_thresh": "-27.01",
+        "normalization_type": "dynamic",
+        "target_offset": "0.07"
+      }
+    }
+  ],
+  "technicalStatus": "PASS",
+  "contentReview": {
+    "status": "PASS",
+    "chapterReview": "13/13 topic match, major-label readability and no usable secret exposed",
+    "evidence": [
+      "video-review-approved.txt",
+      "native13chapterframes",
+      "key-final-720.png",
+      "KEY_REDACTION.json",
+      "PRIVACY_INIT_QA.json"
+    ],
+    "limitations": [
+      "Some genuine loading states remain; no instant-backend or performance claim",
+      "Once-only key line intentionally hidden in the recording, not a failed application display",
+      "Dense JSON best viewed fullscreen or in the written guide",
+      "Advanced OAuth/bridge terminal operations are explained, not all visually executed",
+      "Sentence-timed captions, not original production-film word-sync certification"
+    ]
+  },
+  "status": "PASS",
+  "files": {
+    "contact-outro.mp4": {
+      "bytes": 41271,
+      "sha256": "c66878fc123d90afc0d3c79dda4d65ec48d746d4febd00cc9055f13da4dc70bf"
+    },
+    "gopura-complete-tutorial-1080p.mp4": {
+      "bytes": 20724342,
+      "sha256": "2daaf21aa30f9c49f5a923b227aad403c1efedb8a67168dfc39582a2eb07e602"
+    },
+    "gopura-complete-tutorial-narration.wav": {
+      "bytes": 44933346,
+      "sha256": "ce1f41af341682d51d824845bf128ce5961434264a0e3149c78fcd8c0856b1de"
+    },
+    "gopura-complete-tutorial-narration.mp3": {
+      "bytes": 11235089,
+      "sha256": "7b68fa0c2f4fe48933782197a244f0100e3ad2789dbaf34a89053fdf978786f8"
+    },
+    "gopura-complete-tutorial-720p.mp4": {
+      "bytes": 15565282,
+      "sha256": "d5622a2a3c2e7661df646bf2108f6f10ccde576232286dfcbaa83a47f919ba4e"
+    },
+    "gopura-complete-tutorial-1080p.webm": {
+      "bytes": 27334595,
+      "sha256": "ef64c564edd677f2120da79ff96d554ccf52f41381bfcf1a98f270d7f4658c90"
+    },
+    "poster.webp": {
+      "bytes": 56778,
+      "sha256": "21777717a68f4223a2ea93e8a2d56f8776eb8b551f98f579bc494abf587e7680"
+    },
+    "captions.en.vtt": {
+      "bytes": 16777,
+      "sha256": "01dc78a0ff0e45c88a21fa68073a82d5ff612effe63ab8f1dc0f29388541da3b"
+    },
+    "chapters.vtt": {
+      "bytes": 840,
+      "sha256": "21a2c1ad452ad4a0faa60c3beb84101f94e65832e1d46df59191ddd3ff95028e"
+    },
+    "transcript.md": {
+      "bytes": 7754,
+      "sha256": "ee44f677b4a6e292e190e5153d72d4ebc1a3168ce0fb650a04e9f13aba02527a"
+    },
+    "chapters/01.mp4": {
+      "bytes": 1220189,
+      "sha256": "5cfa33a8d138a5af306a9784d1437c71304bf672681e681490a8e6fd930d6659"
+    },
+    "chapters/02.mp4": {
+      "bytes": 1624546,
+      "sha256": "e9d226f7b7bce7119ef7d90406205fdb8378fba18f01f04728bf4bb635157158"
+    },
+    "chapters/03.mp4": {
+      "bytes": 1831514,
+      "sha256": "e248dabc4f34202ba524f4ab930b06ee21979780d31c05d32ffad88da1acfcc2"
+    },
+    "chapters/04.mp4": {
+      "bytes": 1715891,
+      "sha256": "d0fffcd70f9eca84621897b3a222b1ff0aa781602d5cb75a936f7ec3824e1f1c"
+    },
+    "chapters/05.mp4": {
+      "bytes": 1815888,
+      "sha256": "80b1102358cde60e79a9e91793a9aa2235a2deff5ab6ab9370da098251cd7290"
+    },
+    "chapters/06.mp4": {
+      "bytes": 1656969,
+      "sha256": "694038d79623ae249bbb2b6cb1dd6947017cea6b398e36309fb25ff6d761128a"
+    },
+    "chapters/07.mp4": {
+      "bytes": 1585681,
+      "sha256": "154e58621aaf78c12c41475a76d972238ac0cd52e0280adf30ebc62e4b6078ad"
+    },
+    "chapters/08.mp4": {
+      "bytes": 1470584,
+      "sha256": "538bfa6e361d7c3098afd4d9b8029980c28e71b3e41caf9c6c150f0540c93f49"
+    },
+    "chapters/09.mp4": {
+      "bytes": 1294036,
+      "sha256": "5f79104a82d26a1dd18fdcd752da323a9a5b8f9ccfd12c207eee66edd83cb37a"
+    },
+    "chapters/10.mp4": {
+      "bytes": 1308567,
+      "sha256": "b596e9d1b4e8829e01fce198eec5447652618d8d0d8d7459970ce8511711158f"
+    },
+    "chapters/11.mp4": {
+      "bytes": 1356465,
+      "sha256": "58645e79ea3b8ceeb4ec412fb50eb2e7e0be173906bad60a793679ba5a1a1db7"
+    },
+    "chapters/12.mp4": {
+      "bytes": 1691918,
+      "sha256": "2154b2f7c6da2ebf84d89b2e75cbbee901a29a68eb3ada4126474d8dc2aacce4"
+    },
+    "chapters/13.mp4": {
+      "bytes": 2409185,
+      "sha256": "88e65935fab3221acf14817c020e465d2776a22b936d59322936250395c723b3"
+    }
+  },
+  "reviewedAt": "2026-12-04T11:22:40.383921+00:00",
+  "captionLayoutCorrection": {
+    "wordsAnd130TimingsUnchanged": true,
+    "unchangedMediaHashesVerified": true,
+    "wrapCharacters": 32,
+    "linePercent": 68,
+    "nativePresentation": "PASS: actual desktop and360px phone screenshots inspected; all words fit, above footer credit and native controls"
+  }
+}

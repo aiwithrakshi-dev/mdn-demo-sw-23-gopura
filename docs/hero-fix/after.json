@@ -1,0 +1,118 @@
+{
+  "target": "Actual managed Preview",
+  "phase": "after",
+  "generatedAt": "2026-12-04T12:02:26.422Z",
+  "scope": "Forced8GB normal-motion WebGL desktop; theme and tilt; restricted-device fallbacks. Screenshots require separate native visual review.",
+  "results": [
+    {
+      "id": "desktop-dark",
+      "status": "PASS",
+      "state": {
+        "mode": "loaded",
+        "canvas": true,
+        "width": 591.125,
+        "height": 480,
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "bg": "#0e0f11",
+        "renderBg": "#0e0f11"
+      }
+    },
+    {
+      "id": "desktop-light-theme-change",
+      "status": "PASS",
+      "state": {
+        "bg": "#f7f6f2",
+        "renderBg": "#f7f6f2",
+        "canvas": true
+      }
+    },
+    {
+      "id": "desktop-pointer-tilt",
+      "status": "PASS"
+    },
+    {
+      "id": "phone",
+      "status": "PASS",
+      "state": {
+        "mode": "fallback-static",
+        "canvas": false,
+        "width": 328,
+        "height": 360,
+        "documentWidth": 360,
+        "viewport": 360,
+        "bg": "#0e0f11"
+      }
+    },
+    {
+      "id": "reduced-motion",
+      "status": "PASS",
+      "state": {
+        "mode": "fallback-static",
+        "canvas": false,
+        "width": 591.125,
+        "height": 480,
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "bg": "#0e0f11"
+      }
+    },
+    {
+      "id": "no-webgl",
+      "status": "PASS",
+      "state": {
+        "mode": "fallback-webgl",
+        "canvas": false,
+        "width": 591.125,
+        "height": 480,
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "bg": "#0e0f11"
+      }
+    },
+    {
+      "id": "low-memory",
+      "status": "PASS",
+      "state": {
+        "mode": "fallback-static",
+        "canvas": false,
+        "width": 591.125,
+        "height": 480,
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "bg": "#0e0f11"
+      }
+    },
+    {
+      "id": "save-data",
+      "status": "PASS",
+      "state": {
+        "mode": "fallback-static",
+        "canvas": false,
+        "width": 591.125,
+        "height": 480,
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "bg": "#0e0f11"
+      }
+    }
+  ],
+  "nativeVisualReview": {
+    "status": "PASS",
+    "reviewedAt": "2026-12-04T12:04:13.547186+00:00",
+    "method": "Native inspection of actual Preview screenshots; separate from functional assertions",
+    "desktopEvidence": [
+      "after-desktop-dark.png",
+      "after-desktop-light.png",
+      "after-desktop-tilt.png"
+    ],
+    "fallbackEvidence": [
+      "after-phone.png",
+      "after-reduced-motion.png",
+      "after-no-webgl.png",
+      "after-low-memory.png",
+      "after-save-data.png"
+    ],
+    "findings": "Tower/arch clear in both themes; floor rectangle absent; tilted trail clears route caption; supplied fallback readable. Full original UI/performance acceptance not certified."
+  }
+}

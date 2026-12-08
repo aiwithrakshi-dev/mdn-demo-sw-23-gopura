@@ -1,0 +1,214 @@
+[
+  {
+    "name": "Owner 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Create toolset through dialog and verify after reload",
+    "status": "PASS"
+  },
+  {
+    "name": "Create once-only key through dialog",
+    "status": "PASS"
+  },
+  {
+    "name": "Playground real open-data request",
+    "status": "PASS"
+  },
+  {
+    "name": "Settings section keyboard and selection controls",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 workspaces",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 plans",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 connectors",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 datasets",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 chaos",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 watermark",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 users",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 system",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Create toolset through dialog and verify after reload",
+    "status": "PASS"
+  },
+  {
+    "name": "Create once-only key through dialog",
+    "status": "PASS"
+  },
+  {
+    "name": "Playground real open-data request",
+    "status": "PASS"
+  },
+  {
+    "name": "Settings section keyboard and selection controls",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 workspaces",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 plans",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 connectors",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 datasets",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 chaos",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 watermark",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 users",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 system",
+    "status": "PASS"
+  },
+  {
+    "name": "Public lookup and accordion controls",
+    "status": "PASS"
+  }
+]

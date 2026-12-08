@@ -1,0 +1,7 @@
+{
+  "generated": "2026-12-04T08:44:08.199Z",
+  "legacyRows": 4,
+  "activeLegacyRows": 0,
+  "seedVersion": 3,
+  "scope": "Runtime DB check of four deterministic legacy key hashes; hashes and secrets are omitted."
+}

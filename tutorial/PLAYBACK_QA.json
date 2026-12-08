@@ -1,0 +1,148 @@
+{
+  "target": "Actual managed Preview",
+  "generatedAt": "2026-12-04T11:34:18.107Z",
+  "results": [
+    {
+      "name": "no sound autoplay",
+      "status": "PASS",
+      "details": "Poster only until explicit Play"
+    },
+    {
+      "name": "landing CTA focus",
+      "status": "PASS"
+    },
+    {
+      "name": "desktop real playback",
+      "status": "PASS",
+      "details": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 468.007
+      }
+    },
+    {
+      "name": "English captions enabled",
+      "status": "PASS",
+      "details": [
+        {
+          "kind": "captions",
+          "mode": "showing",
+          "cues": 130
+        },
+        {
+          "kind": "chapters",
+          "mode": "disabled"
+        }
+      ]
+    },
+    {
+      "name": "all thirteen measured chapter seeks",
+      "status": "PASS",
+      "details": [
+        {
+          "chapter": 1,
+          "expected": 0,
+          "actual": 0.017041
+        },
+        {
+          "chapter": 2,
+          "expected": 27.9,
+          "actual": 27.911836
+        },
+        {
+          "chapter": 3,
+          "expected": 64.96666666666667,
+          "actual": 64.973251
+        },
+        {
+          "chapter": 4,
+          "expected": 102.03333333333333,
+          "actual": 102.045203
+        },
+        {
+          "chapter": 5,
+          "expected": 137.8,
+          "actual": 137.814723
+        },
+        {
+          "chapter": 6,
+          "expected": 177.66666666666669,
+          "actual": 177.686897
+        },
+        {
+          "chapter": 7,
+          "expected": 213.5666666666667,
+          "actual": 213.57146
+        },
+        {
+          "chapter": 8,
+          "expected": 245.53333333333336,
+          "actual": 245.546002
+        },
+        {
+          "chapter": 9,
+          "expected": 281.83333333333337,
+          "actual": 281.837749
+        },
+        {
+          "chapter": 10,
+          "expected": 312.83333333333337,
+          "actual": 312.833333
+        },
+        {
+          "chapter": 11,
+          "expected": 345.6,
+          "actual": 345.619728
+        },
+        {
+          "chapter": 12,
+          "expected": 377.43333333333334,
+          "actual": 377.437337
+        },
+        {
+          "chapter": 13,
+          "expected": 416.8666666666667,
+          "actual": 416.873364
+        }
+      ]
+    },
+    {
+      "name": "complete spoken transcript",
+      "status": "PASS"
+    },
+    {
+      "name": "Guides has thirteen current-version clips",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile 720p playback",
+      "status": "PASS",
+      "details": {
+        "width": 1280,
+        "height": 720,
+        "viewport": 360,
+        "documentWidth": 360,
+        "activeNativeCaptions": true
+      }
+    },
+    {
+      "name": "interrupted media actionable retry",
+      "status": "PASS"
+    },
+    {
+      "name": "managed storage range requests",
+      "status": "PASS",
+      "details": {
+        "status": 206,
+        "contentType": "video/mp4",
+        "contentRange": "bytes 0-1023/20724342",
+        "cacheControl": "max-age=31536000"
+      }
+    },
+    {
+      "name": "no uncaught page errors",
+      "status": "PASS",
+      "details": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+Starting video analysis...
+Submitting video analysis task...
+Task submitted (ID: video-analysis-aae7565a-3213-4e9c-93e9-6f51133e93c9)
+[8s] Status: Analyzing video content with AI...
+[33s] Still processing, please wait...
+[1m3s] Still processing, please wait...
+[1m11s] Status: Analysis completed
+[1m11s] Analysis completed!
+Full analysis result saved to: /home/ubuntu/gopura/video_gopura-complete-tutorial-720p_analysis_20261204_110454.md
+Note: This tool performs AI-based visual and audio analysis, not verbatim transcription. For detailed speech transcription, use `manus-speech-to-text` instead.
+Analysis result:
+
+01. Workspace login; narration-topic match yes; major labels readable yes; secret visible no.
+02. Switch workspaces; narration-topic match yes; major labels readable yes; secret visible no.
+03. Catalog search; narration-topic match yes; major labels readable yes; secret visible no.
+04. Build toolset; narration-topic match yes; major labels readable yes; secret visible no.
+05. Create key; narration-topic match yes; major labels readable yes; secret visible yes.
+06. Add connection; narration-topic match yes; major labels readable yes; secret visible no.
+07. Manage consent; narration-topic match yes; major labels readable yes; secret visible no.
+08. Run playground; narration-topic match yes; major labels readable yes; secret visible no.
+09. Trace logs; narration-topic match yes; major labels readable yes; secret visible no.
+10. View usage; narration-topic match yes; major labels readable yes; secret visible no.
+11. Resolve alerts; narration-topic match yes; major labels readable yes; secret visible no.
+12. Admin settings; narration-topic match yes; major labels readable yes; secret visible no.
+13. Read docs; narration-topic match yes; major labels readable yes; secret visible no.
+
+The persistent bottom-left credit text contains a grammatical typo, stating "Design & developed".

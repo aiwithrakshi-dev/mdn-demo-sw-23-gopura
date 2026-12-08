@@ -1,0 +1,146 @@
+{
+  "credit": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+  "checkedAt": "2026-12-04T12:02:56.349902+00:00",
+  "scope": "Unchanged approved tutorial media after decorative hero renderer fix",
+  "status": "PASS",
+  "files": [
+    {
+      "path": "tutorial/output/contact-outro.mp4",
+      "status": "PASS",
+      "bytes": 41271,
+      "sha256": "c66878fc123d90afc0d3c79dda4d65ec48d746d4febd00cc9055f13da4dc70bf"
+    },
+    {
+      "path": "tutorial/output/gopura-complete-tutorial-1080p.mp4",
+      "status": "PASS",
+      "bytes": 20724342,
+      "sha256": "2daaf21aa30f9c49f5a923b227aad403c1efedb8a67168dfc39582a2eb07e602"
+    },
+    {
+      "path": "tutorial/output/gopura-complete-tutorial-narration.wav",
+      "status": "PASS",
+      "bytes": 44933346,
+      "sha256": "ce1f41af341682d51d824845bf128ce5961434264a0e3149c78fcd8c0856b1de"
+    },
+    {
+      "path": "tutorial/output/gopura-complete-tutorial-narration.mp3",
+      "status": "PASS",
+      "bytes": 11235089,
+      "sha256": "7b68fa0c2f4fe48933782197a244f0100e3ad2789dbaf34a89053fdf978786f8"
+    },
+    {
+      "path": "tutorial/output/gopura-complete-tutorial-720p.mp4",
+      "status": "PASS",
+      "bytes": 15565282,
+      "sha256": "d5622a2a3c2e7661df646bf2108f6f10ccde576232286dfcbaa83a47f919ba4e"
+    },
+    {
+      "path": "tutorial/output/gopura-complete-tutorial-1080p.webm",
+      "status": "PASS",
+      "bytes": 27334595,
+      "sha256": "ef64c564edd677f2120da79ff96d554ccf52f41381bfcf1a98f270d7f4658c90"
+    },
+    {
+      "path": "tutorial/output/poster.webp",
+      "status": "PASS",
+      "bytes": 56778,
+      "sha256": "21777717a68f4223a2ea93e8a2d56f8776eb8b551f98f579bc494abf587e7680"
+    },
+    {
+      "path": "tutorial/output/captions.en.vtt",
+      "status": "PASS",
+      "bytes": 16777,
+      "sha256": "01dc78a0ff0e45c88a21fa68073a82d5ff612effe63ab8f1dc0f29388541da3b"
+    },
+    {
+      "path": "tutorial/output/chapters.vtt",
+      "status": "PASS",
+      "bytes": 840,
+      "sha256": "21a2c1ad452ad4a0faa60c3beb84101f94e65832e1d46df59191ddd3ff95028e"
+    },
+    {
+      "path": "tutorial/output/transcript.md",
+      "status": "PASS",
+      "bytes": 7754,
+      "sha256": "ee44f677b4a6e292e190e5153d72d4ebc1a3168ce0fb650a04e9f13aba02527a"
+    },
+    {
+      "path": "tutorial/output/chapters/01.mp4",
+      "status": "PASS",
+      "bytes": 1220189,
+      "sha256": "5cfa33a8d138a5af306a9784d1437c71304bf672681e681490a8e6fd930d6659"
+    },
+    {
+      "path": "tutorial/output/chapters/02.mp4",
+      "status": "PASS",
+      "bytes": 1624546,
+      "sha256": "e9d226f7b7bce7119ef7d90406205fdb8378fba18f01f04728bf4bb635157158"
+    },
+    {
+      "path": "tutorial/output/chapters/03.mp4",
+      "status": "PASS",
+      "bytes": 1831514,
+      "sha256": "e248dabc4f34202ba524f4ab930b06ee21979780d31c05d32ffad88da1acfcc2"
+    },
+    {
+      "path": "tutorial/output/chapters/04.mp4",
+      "status": "PASS",
+      "bytes": 1715891,
+      "sha256": "d0fffcd70f9eca84621897b3a222b1ff0aa781602d5cb75a936f7ec3824e1f1c"
+    },
+    {
+      "path": "tutorial/output/chapters/05.mp4",
+      "status": "PASS",
+      "bytes": 1815888,
+      "sha256": "80b1102358cde60e79a9e91793a9aa2235a2deff5ab6ab9370da098251cd7290"
+    },
+    {
+      "path": "tutorial/output/chapters/06.mp4",
+      "status": "PASS",
+      "bytes": 1656969,
+      "sha256": "694038d79623ae249bbb2b6cb1dd6947017cea6b398e36309fb25ff6d761128a"
+    },
+    {
+      "path": "tutorial/output/chapters/07.mp4",
+      "status": "PASS",
+      "bytes": 1585681,
+      "sha256": "154e58621aaf78c12c41475a76d972238ac0cd52e0280adf30ebc62e4b6078ad"
+    },
+    {
+      "path": "tutorial/output/chapters/08.mp4",
+      "status": "PASS",
+      "bytes": 1470584,
+      "sha256": "538bfa6e361d7c3098afd4d9b8029980c28e71b3e41caf9c6c150f0540c93f49"
+    },
+    {
+      "path": "tutorial/output/chapters/09.mp4",
+      "status": "PASS",
+      "bytes": 1294036,
+      "sha256": "5f79104a82d26a1dd18fdcd752da323a9a5b8f9ccfd12c207eee66edd83cb37a"
+    },
+    {
+      "path": "tutorial/output/chapters/10.mp4",
+      "status": "PASS",
+      "bytes": 1308567,
+      "sha256": "b596e9d1b4e8829e01fce198eec5447652618d8d0d8d7459970ce8511711158f"
+    },
+    {
+      "path": "tutorial/output/chapters/11.mp4",
+      "status": "PASS",
+      "bytes": 1356465,
+      "sha256": "58645e79ea3b8ceeb4ec412fb50eb2e7e0be173906bad60a793679ba5a1a1db7"
+    },
+    {
+      "path": "tutorial/output/chapters/12.mp4",
+      "status": "PASS",
+      "bytes": 1691918,
+      "sha256": "2154b2f7c6da2ebf84d89b2e75cbbee901a29a68eb3ada4126474d8dc2aacce4"
+    },
+    {
+      "path": "tutorial/output/chapters/13.mp4",
+      "status": "PASS",
+      "bytes": 2409185,
+      "sha256": "88e65935fab3221acf14817c020e465d2776a22b936d59322936250395c723b3"
+    }
+  ]
+}

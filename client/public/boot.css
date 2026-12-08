@@ -1,0 +1,100 @@
+/*! Gopura · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+#public-fallback {
+  color: #edebe6;
+  background: #0e0f11;
+  font:
+    400 16px/1.6 "IBM Plex Sans",
+    sans-serif;
+  min-height: 100vh;
+}
+#public-fallback * {
+  box-sizing: border-box;
+}
+#public-fallback .boot-wrap {
+  max-width: 1280px;
+  margin: auto;
+  padding: 24px 32px;
+}
+#public-fallback nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 1px solid #2c3036;
+  padding-bottom: 24px;
+}
+#public-fallback a {
+  color: #f2c46a;
+  text-underline-offset: 4px;
+}
+#public-fallback h1 {
+  font:
+    800 clamp(32px, 5vw, 64px) / 1.1 "Bricolage Grotesque",
+    sans-serif;
+  max-width: 900px;
+  text-wrap: balance;
+  margin: 56px 0 24px;
+}
+#public-fallback h2 {
+  font:
+    700 24px/1.3 "Bricolage Grotesque",
+    sans-serif;
+  margin-top: 40px;
+}
+#public-fallback p {
+  max-width: 80ch;
+}
+#public-fallback li {
+  margin: 12px 0;
+}
+#public-fallback pre {
+  overflow: auto;
+  padding: 24px;
+  background: #16181b;
+  border: 1px solid #2c3036;
+}
+#public-fallback footer {
+  border-top: 1px solid #2c3036;
+  margin-top: 56px;
+  padding-top: 24px;
+  font-size: 13px;
+}
+#public-fallback #boot-status {
+  color: #a3a39c;
+  font-size: 13px;
+}
+#public-fallback .boot-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 32px;
+}
+#public-fallback .boot-hero img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+#public-fallback .boot-action {
+  display: inline-block;
+  background: #f2b33d;
+  color: #241800;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+html[data-app-state="ready"] #public-fallback {
+  display: none;
+}
+#root:empty {
+  display: none;
+}
+@media (max-width: 767px) {
+  #public-fallback .boot-wrap {
+    padding: 24px 16px;
+  }
+  #public-fallback .boot-hero {
+    grid-template-columns: 1fr;
+  }
+}

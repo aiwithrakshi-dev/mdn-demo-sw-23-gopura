@@ -1,0 +1,586 @@
+[
+  {
+    "name": "Owner 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 360 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 360 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 360 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 360 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 360 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 workspaces",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 plans",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 connectors",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 datasets",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 chaos",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 watermark",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 360 users",
+    "status": "FAIL",
+    "error": "View API error"
+  },
+  {
+    "name": "Platform admin 360 system",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner 1440 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Create toolset through dialog and verify after reload",
+    "status": "PASS"
+  },
+  {
+    "name": "Create once-only key through dialog",
+    "status": "FAIL",
+    "error": "locator.selectOption: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('dialog').getByLabel('Toolset', { exact: true })\u001b[22m\n"
+  },
+  {
+    "name": "Playground real open-data request",
+    "status": "FAIL",
+    "error": "locator.selectOption: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Toolset', { exact: true })\u001b[22m\n"
+  },
+  {
+    "name": "Settings section keyboard and selection controls",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin 1440 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Developer 1440 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Analyst 1440 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 toolsets",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 keys",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 connections",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 end-users",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 logs",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 usage",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 alerts",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 settings",
+    "status": "PASS"
+  },
+  {
+    "name": "Mysuru owner 1440 about",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 UI sign-in",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 overview",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 workspaces",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 plans",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 connectors",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 datasets",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 chaos",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 watermark",
+    "status": "PASS"
+  },
+  {
+    "name": "Platform admin 1440 users",
+    "status": "FAIL",
+    "error": "View API error"
+  },
+  {
+    "name": "Platform admin 1440 system",
+    "status": "PASS"
+  },
+  {
+    "name": "Public lookup and accordion controls",
+    "status": "PASS"
+  }
+]

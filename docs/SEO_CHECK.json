@@ -1,0 +1,74 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "title": "Gopura \u2014 India&#39;s business tools for AI agents",
+    "body_h1": true,
+    "private_noindex": false,
+    "bytes": 8276
+  },
+  {
+    "route": "/catalog",
+    "status": 200,
+    "title": "Indian business tool catalogue \u2014 Gopura",
+    "body_h1": true,
+    "private_noindex": false,
+    "bytes": 7610
+  },
+  {
+    "route": "/catalog/pincode_lookup",
+    "status": 200,
+    "title": "pincode_lookup input schema and usage \u2014 Gopura",
+    "body_h1": true,
+    "private_noindex": false,
+    "bytes": 3539
+  },
+  {
+    "route": "/catalog/not-a-tool",
+    "status": 404,
+    "title": "Page not found \u2014 Gopura",
+    "body_h1": true,
+    "private_noindex": true,
+    "bytes": 2772
+  },
+  {
+    "route": "/docs",
+    "status": 200,
+    "title": "MCP gateway documentation and quickstart \u2014 Gopura",
+    "body_h1": true,
+    "private_noindex": false,
+    "bytes": 8604
+  },
+  {
+    "route": "/guides",
+    "status": 200,
+    "title": "Developer guides and workflow reference \u2014 Gopura",
+    "body_h1": true,
+    "private_noindex": false,
+    "bytes": 3703
+  },
+  {
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy and credential handling \u2014 Gopura",
+    "body_h1": true,
+    "private_noindex": false,
+    "bytes": 3765
+  },
+  {
+    "route": "/missing-page",
+    "status": 404,
+    "title": "Page not found \u2014 Gopura",
+    "body_h1": true,
+    "private_noindex": true,
+    "bytes": 2772
+  },
+  {
+    "route": "/app",
+    "status": 200,
+    "title": "Gopura secure workspace",
+    "body_h1": false,
+    "private_noindex": true,
+    "bytes": 2005
+  }
+]

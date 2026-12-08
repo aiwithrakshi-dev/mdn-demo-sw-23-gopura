@@ -1,0 +1,101 @@
+{
+  "mode": "check",
+  "ready": false,
+  "audio": [],
+  "clips": [
+    {
+      "scene": "intro",
+      "path": "/home/ubuntu/gopura/film/clips/intro-overview.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    },
+    {
+      "scene": "chapter-02",
+      "path": "/home/ubuntu/gopura/film/clips/02-catalog.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    },
+    {
+      "scene": "chapter-03",
+      "path": "/home/ubuntu/gopura/film/clips/03-toolsets.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    },
+    {
+      "scene": "chapter-04",
+      "path": "/home/ubuntu/gopura/film/clips/04-keys-oauth.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    },
+    {
+      "scene": "chapter-05",
+      "path": "/home/ubuntu/gopura/film/clips/05-vault.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    },
+    {
+      "scene": "chapter-06",
+      "path": "/home/ubuntu/gopura/film/clips/06-trace.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    },
+    {
+      "scene": "chapter-07",
+      "path": "/home/ubuntu/gopura/film/clips/07-usage.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    },
+    {
+      "scene": "chapter-08",
+      "path": "/home/ubuntu/gopura/film/clips/08-health.mp4",
+      "exists": false,
+      "realCaptureRequired": true
+    }
+  ],
+  "warnings": [],
+  "blockers": [
+    "film/APP_READY is missing; wait for the parent audit gate and real frontend sync.",
+    "missing real app clip: intro-overview.mp4",
+    "missing real app clip: 02-catalog.mp4",
+    "missing real app clip: 03-toolsets.mp4",
+    "missing real app clip: 04-keys-oauth.mp4",
+    "missing real app clip: 05-vault.mp4",
+    "missing real app clip: 06-trace.mp4",
+    "missing real app clip: 07-usage.mp4",
+    "missing real app clip: 08-health.mp4",
+    "missing per-beat Manus WAV: audio/intro-01.wav",
+    "missing per-beat Manus WAV: audio/intro-02.wav",
+    "missing per-beat Manus WAV: audio/intro-03.wav",
+    "missing per-beat Manus WAV: audio/02-01.wav",
+    "missing per-beat Manus WAV: audio/02-02.wav",
+    "missing per-beat Manus WAV: audio/02-03.wav",
+    "missing per-beat Manus WAV: audio/03-01.wav",
+    "missing per-beat Manus WAV: audio/03-02.wav",
+    "missing per-beat Manus WAV: audio/03-03.wav",
+    "missing per-beat Manus WAV: audio/04-01.wav",
+    "missing per-beat Manus WAV: audio/04-02.wav",
+    "missing per-beat Manus WAV: audio/04-03.wav",
+    "missing per-beat Manus WAV: audio/05-01.wav",
+    "missing per-beat Manus WAV: audio/05-02.wav",
+    "missing per-beat Manus WAV: audio/05-03.wav",
+    "missing per-beat Manus WAV: audio/06-01.wav",
+    "missing per-beat Manus WAV: audio/06-02.wav",
+    "missing per-beat Manus WAV: audio/06-03.wav",
+    "missing per-beat Manus WAV: audio/07-01.wav",
+    "missing per-beat Manus WAV: audio/07-02.wav",
+    "missing per-beat Manus WAV: audio/07-03.wav",
+    "missing per-beat Manus WAV: audio/08-01.wav",
+    "missing per-beat Manus WAV: audio/08-02.wav",
+    "missing per-beat Manus WAV: audio/08-03.wav",
+    "missing per-beat Manus WAV: audio/outro-01.wav",
+    "missing per-beat Manus WAV: audio/outro-02.wav",
+    "missing per-beat Manus WAV: audio/outro-03.wav",
+    "all 27 per-beat WAVs are required; narration.wav is not accepted as a timing substitute.",
+    "missing audio/word-timestamps.json; render requires measured word timestamps, not a word-count estimate."
+  ],
+  "scriptWords": 298,
+  "timeline": {
+    "status": "blocked",
+    "reason": "complete per-beat 48 kHz audio is required"
+  }
+}

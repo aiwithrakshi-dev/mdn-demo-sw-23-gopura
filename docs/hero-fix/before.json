@@ -1,0 +1,33 @@
+{
+  "target": "Actual managed Preview",
+  "phase": "before",
+  "generatedAt": "2026-12-04T11:52:33.023Z",
+  "scope": "Forced8GB normal-motion WebGL desktop; theme and tilt; restricted-device fallbacks. Screenshots require separate native visual review.",
+  "results": [
+    {
+      "id": "desktop-dark",
+      "status": "PASS",
+      "state": {
+        "mode": "loaded",
+        "canvas": true,
+        "width": 591.125,
+        "height": 480,
+        "documentWidth": 1440,
+        "viewport": 1440,
+        "bg": "#0e0f11"
+      }
+    },
+    {
+      "id": "desktop-light-theme-change",
+      "status": "PASS",
+      "state": {
+        "bg": "#f7f6f2",
+        "canvas": true
+      }
+    },
+    {
+      "id": "desktop-pointer-tilt",
+      "status": "PASS"
+    }
+  ]
+}

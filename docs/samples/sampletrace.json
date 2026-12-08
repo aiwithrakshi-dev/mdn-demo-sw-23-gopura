@@ -1,0 +1,73 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/logs/180159"
+  },
+  "response": {
+    "status": 200,
+    "item": {
+      "id": 180159,
+      "workspace_id": 1,
+      "toolset_id": 30008,
+      "key_id": 240009,
+      "end_user_id": null,
+      "tool_name": "gst_validate_gstin",
+      "outcome": "ok",
+      "http_status": 200,
+      "units": 0,
+      "latency_ms": 1094,
+      "upstream_ms": null,
+      "cache_hit": 1,
+      "input_hash": "1b73b6933fc4282d7043a235a3be489d8338773bd0b41043d096dbd4d15954cd",
+      "redacted_input": {
+        "gstin": "29ABCDE1234F1ZW"
+      },
+      "redacted_output": {
+        "checksumValid": true,
+        "embeddedPan": "ABC••••F",
+        "gstin": "29ABCDE1234F1ZW",
+        "license": "Validation implementation: MIT; government identifier rules",
+        "sampleDataset": false,
+        "source": "GSTIN format, state-code and base-36 checksum rules",
+        "sourceUrl": "https://www.gst.gov.in/",
+        "stateCode": "29",
+        "valid": true,
+        "version": "rules-2026-12-04"
+      },
+      "transport": "rest",
+      "created_at": "2026-12-04 09:08:22",
+      "updated_at": "2026-12-04 09:08:22"
+    },
+    "stages": [
+      {
+        "stage": "authenticate",
+        "durationMs": 1,
+        "result": "ok"
+      },
+      {
+        "stage": "authorise",
+        "durationMs": 1,
+        "result": "ok"
+      },
+      {
+        "stage": "validate",
+        "durationMs": 1,
+        "result": "ok"
+      },
+      {
+        "stage": "connector",
+        "durationMs": 1094,
+        "result": "ok"
+      }
+    ]
+  },
+  "timings": [
+    {
+      "client": "owner@navya.demo",
+      "method": "GET",
+      "path": "/api/v1/logs/180159",
+      "status": 200,
+      "elapsedMs": 882
+    }
+  ]
+}

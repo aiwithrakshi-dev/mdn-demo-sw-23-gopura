@@ -1,0 +1,283 @@
+{
+  "target": "Actual managed Preview",
+  "generatedAt": "2026-12-04T11:27:00.442Z",
+  "scope": "Owner sign-in and twelve route reloads; local and session storage denied; desktop normal motion and phone reduced motion; no mutation except fictional-account sign-in",
+  "results": [
+    {
+      "device": "desktop",
+      "route": "/app",
+      "status": "PASS",
+      "state": {
+        "heading": "Workspace overview",
+        "textLength": 2571,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/catalog",
+      "status": "PASS",
+      "state": {
+        "heading": "Tool catalogue",
+        "textLength": 2717,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/toolsets",
+      "status": "PASS",
+      "state": {
+        "heading": "Toolsets",
+        "textLength": 4084,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/keys",
+      "status": "PASS",
+      "state": {
+        "heading": "Gateway keys",
+        "textLength": 4080,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/connections",
+      "status": "PASS",
+      "state": {
+        "heading": "Connections",
+        "textLength": 848,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/end-users",
+      "status": "PASS",
+      "state": {
+        "heading": "End users",
+        "textLength": 3238,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/playground",
+      "status": "PASS",
+      "state": {
+        "heading": "Playground",
+        "textLength": 993,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/logs",
+      "status": "PASS",
+      "state": {
+        "heading": "Call logs",
+        "textLength": 5734,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/usage",
+      "status": "PASS",
+      "state": {
+        "heading": "Usage & statements",
+        "textLength": 2905,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/alerts",
+      "status": "PASS",
+      "state": {
+        "heading": "Alerts",
+        "textLength": 710,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/audit",
+      "status": "PASS",
+      "state": {
+        "heading": "Audit log",
+        "textLength": 8277,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "route": "/app/settings",
+      "status": "PASS",
+      "state": {
+        "heading": "Settings",
+        "textLength": 219,
+        "documentWidth": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "device": "desktop",
+      "scope": "uncaught page errors",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "device": "phone",
+      "route": "/app",
+      "status": "PASS",
+      "state": {
+        "heading": "Workspace overview",
+        "textLength": 2536,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/catalog",
+      "status": "PASS",
+      "state": {
+        "heading": "Tool catalogue",
+        "textLength": 2717,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/toolsets",
+      "status": "PASS",
+      "state": {
+        "heading": "Toolsets",
+        "textLength": 4084,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/keys",
+      "status": "PASS",
+      "state": {
+        "heading": "Gateway keys",
+        "textLength": 4080,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/connections",
+      "status": "PASS",
+      "state": {
+        "heading": "Connections",
+        "textLength": 848,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/end-users",
+      "status": "PASS",
+      "state": {
+        "heading": "End users",
+        "textLength": 3238,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/playground",
+      "status": "PASS",
+      "state": {
+        "heading": "Playground",
+        "textLength": 1001,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/logs",
+      "status": "PASS",
+      "state": {
+        "heading": "Call logs",
+        "textLength": 5734,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/usage",
+      "status": "PASS",
+      "state": {
+        "heading": "Usage & statements",
+        "textLength": 2842,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/alerts",
+      "status": "PASS",
+      "state": {
+        "heading": "Alerts",
+        "textLength": 710,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/audit",
+      "status": "PASS",
+      "state": {
+        "heading": "Audit log",
+        "textLength": 8277,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "route": "/app/settings",
+      "status": "PASS",
+      "state": {
+        "heading": "Settings",
+        "textLength": 219,
+        "documentWidth": 360,
+        "viewport": 360
+      }
+    },
+    {
+      "device": "phone",
+      "scope": "uncaught page errors",
+      "status": "PASS",
+      "errors": []
+    }
+  ]
+}

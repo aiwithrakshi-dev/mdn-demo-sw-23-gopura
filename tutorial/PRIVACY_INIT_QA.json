@@ -1,0 +1,8 @@
+{
+  "scope": "Actual Preview DOM privacy initialization; synthetic marker is not a credential or app fixture",
+  "canaryReplaced": true,
+  "publicPasswordHidden": true,
+  "uncaughtErrors": [],
+  "status": "PASS",
+  "generatedAt": "2026-12-04T11:13:27.958Z"
+}

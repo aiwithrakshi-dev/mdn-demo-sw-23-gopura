@@ -1,0 +1,256 @@
+[
+  {
+    "id": "01",
+    "originalDuration": 30.36,
+    "keptDuration": 27.36,
+    "removedLoading": [
+      [
+        0.0,
+        0.5
+      ],
+      [
+        4.0,
+        6.5
+      ]
+    ],
+    "maskedHelper": [
+      [
+        0.5,
+        4.0
+      ]
+    ],
+    "source": "tutorial/raw/01.webm",
+    "clean": "tutorial/raw/clean/01.webm"
+  },
+  {
+    "id": "02",
+    "originalDuration": 40.6,
+    "keptDuration": 32.6,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ],
+      [
+        7.5,
+        10.0
+      ],
+      [
+        12.5,
+        15.0
+      ]
+    ],
+    "maskedHelper": [
+      [
+        5.5,
+        7.5
+      ],
+      [
+        10.5,
+        12.5
+      ]
+    ],
+    "source": "tutorial/raw/02.webm",
+    "clean": "tutorial/raw/clean/02.webm"
+  },
+  {
+    "id": "03",
+    "originalDuration": 39.64,
+    "keptDuration": 39.14,
+    "removedLoading": [
+      [
+        3.5,
+        4.0
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/03.webm",
+    "clean": "tutorial/raw/clean/03.webm"
+  },
+  {
+    "id": "04",
+    "originalDuration": 39.36,
+    "keptDuration": 33.36,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ],
+      [
+        6.5,
+        9.5
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/04.webm",
+    "clean": "tutorial/raw/clean/04.webm"
+  },
+  {
+    "id": "05",
+    "originalDuration": 41.0,
+    "keptDuration": 38.0,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/05.webm",
+    "clean": "tutorial/raw/clean/05.webm"
+  },
+  {
+    "id": "06",
+    "originalDuration": 37.56,
+    "keptDuration": 34.06,
+    "removedLoading": [
+      [
+        0.5,
+        4.0
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/06.webm",
+    "clean": "tutorial/raw/clean/06.webm"
+  },
+  {
+    "id": "07",
+    "originalDuration": 33.48,
+    "keptDuration": 27.479999999999997,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ],
+      [
+        10.5,
+        11.0
+      ],
+      [
+        16.0,
+        18.5
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/07.webm",
+    "clean": "tutorial/raw/clean/07.webm"
+  },
+  {
+    "id": "08",
+    "originalDuration": 39.36,
+    "keptDuration": 36.36,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/08.webm",
+    "clean": "tutorial/raw/clean/08.webm"
+  },
+  {
+    "id": "09",
+    "originalDuration": 30.96,
+    "keptDuration": 27.96,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/09.webm",
+    "clean": "tutorial/raw/clean/09.webm"
+  },
+  {
+    "id": "10",
+    "originalDuration": 34.24,
+    "keptDuration": 31.240000000000002,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/10.webm",
+    "clean": "tutorial/raw/clean/10.webm"
+  },
+  {
+    "id": "11",
+    "originalDuration": 32.36,
+    "keptDuration": 26.36,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ],
+      [
+        12.5,
+        15.5
+      ]
+    ],
+    "maskedHelper": [],
+    "source": "tutorial/raw/11.webm",
+    "clean": "tutorial/raw/clean/11.webm"
+  },
+  {
+    "id": "12",
+    "originalDuration": 42.2,
+    "keptDuration": 37.2,
+    "removedLoading": [
+      [
+        0.0,
+        3.0
+      ],
+      [
+        10.5,
+        12.5
+      ]
+    ],
+    "maskedHelper": [
+      [
+        8.5,
+        10.5
+      ]
+    ],
+    "source": "tutorial/raw/12.webm",
+    "clean": "tutorial/raw/clean/12.webm"
+  },
+  {
+    "id": "13",
+    "originalDuration": 48.04,
+    "keptDuration": 39.04,
+    "removedLoading": [
+      [
+        8.0,
+        11.0
+      ],
+      [
+        18.0,
+        21.0
+      ],
+      [
+        24.0,
+        24.5
+      ],
+      [
+        25.0,
+        27.5
+      ]
+    ],
+    "maskedHelper": [
+      [
+        5.0,
+        8.0
+      ],
+      [
+        28.5,
+        48.0
+      ]
+    ],
+    "source": "tutorial/raw/13.webm",
+    "clean": "tutorial/raw/clean/13.webm"
+  }
+]

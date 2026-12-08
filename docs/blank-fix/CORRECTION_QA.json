@@ -1,0 +1,33 @@
+{
+  "startup": {
+    "pass": 8,
+    "fail": 0,
+    "generatedAt": "2026-12-04T11:25:33.212Z",
+    "evidence": "docs/blank-fix/results.json"
+  },
+  "demoRoutes": {
+    "pass": 26,
+    "fail": 0,
+    "generatedAt": "2026-12-04T11:27:00.442Z",
+    "evidence": "docs/blank-fix/demo-routes.json"
+  },
+  "playback": {
+    "pass": 11,
+    "fail": 0,
+    "generatedAt": "2026-12-04T11:34:18.107Z",
+    "evidence": "tutorial/PLAYBACK_QA.json"
+  },
+  "source": {
+    "typescript": "PASS",
+    "vitest": "32/32 PASS",
+    "limitedDesignLint": "PASS",
+    "sourceCredits": "180 files / zero missing",
+    "build": "PASS",
+    "evidence": "docs/blank-fix/SOURCE_CHECKS.txt",
+    "limitations": [
+      "Vite platform config script notice",
+      "Large console/three chunks; performance gates still open"
+    ]
+  },
+  "captionNativePresentation": "PASS: explicit wrapping; actual desktop and phone frames inspected"
+}

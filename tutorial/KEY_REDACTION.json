@@ -1,0 +1,21 @@
+{
+  "chapter": "05",
+  "scope": "Only the secret text line, not Copy/I saved it or form controls",
+  "rectangle": {
+    "x": 440,
+    "y": 458,
+    "w": 565,
+    "h": 29
+  },
+  "detectedCardIntervals": [
+    [
+      3.0,
+      6.75
+    ]
+  ],
+  "sanitizedSha256": "c7a2d98d3b9531258ad6c8b1e46a79ee471d8d9d898dd8749c9877284e852f01",
+  "status": "PASS",
+  "nativeFrameReview": "1440x934 source at4s: secret line fully hidden; Copy and I saved it preserved",
+  "keyAlreadyRevoked": true,
+  "reviewedAt": "2026-12-04T11:13:13.664099+00:00"
+}

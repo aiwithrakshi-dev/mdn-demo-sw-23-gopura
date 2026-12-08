@@ -1,0 +1,27 @@
+Starting video analysis...
+Submitting video analysis task...
+Task submitted (ID: video-analysis-382353a6-1527-4a36-bf70-6081b082ce76)
+[8s] Status: Analyzing video content with AI...
+[33s] Still processing, please wait...
+[1m3s] Still processing, please wait...
+[1m31s] Status: Analysis completed
+[1m31s] Analysis completed!
+Full analysis result saved to: /home/ubuntu/gopura/video_gopura-complete-tutorial-720p_analysis_20261204_112111.md
+Note: This tool performs AI-based visual and audio analysis, not verbatim transcription. For detailed speech transcription, use `manus-speech-to-text` instead.
+Analysis result:
+
+01. Login; topic matches yes; labels readable yes; secret exposed no.
+02. Switch; topic matches yes; labels readable yes; secret exposed no.
+03. Browse; topic matches yes; labels readable yes; secret exposed no.
+04. Build; topic matches yes; labels readable yes; secret exposed no.
+05. Create key; topic matches yes; labels readable yes; secret exposed no.
+06. Connect; topic matches yes; labels readable yes; secret exposed no.
+07. Revoke; topic matches yes; labels readable yes; secret exposed no.
+08. Run; topic matches yes; labels readable yes; secret exposed no.
+09. Trace; topic matches yes; labels readable yes; secret exposed no.
+10. Usage; topic matches yes; labels readable yes; secret exposed no.
+11. Alerts; topic matches yes; labels readable yes; secret exposed no.
+12. Settings; topic matches yes; labels readable yes; secret exposed no.
+13. Read; topic matches yes; labels readable yes; secret exposed no.
+
+Loading screens occur frequently and the chapter 05 key fails to render visually. Design & developed by mydesignnexus.

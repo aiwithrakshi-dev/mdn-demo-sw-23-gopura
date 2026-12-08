@@ -1,0 +1,154 @@
+{
+  "generated": "2026-12-04T08:59:25.667Z",
+  "checks": [
+    {
+      "id": "isolated-workspace",
+      "status": "PASS",
+      "detail": {
+        "status": 201
+      }
+    },
+    {
+      "id": "source-catalog",
+      "status": "PASS",
+      "detail": {
+        "tools": 13
+      }
+    },
+    {
+      "id": "create-toolset",
+      "status": "PASS",
+      "detail": {
+        "status": 201
+      }
+    },
+    {
+      "id": "create-key",
+      "status": "PASS",
+      "detail": {
+        "status": 201
+      }
+    },
+    {
+      "id": "create-connection",
+      "status": "PASS",
+      "detail": {
+        "status": 201
+      }
+    },
+    {
+      "id": "toolset-after-restart",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "id": "vault-decrypt-after-restart",
+      "status": "PASS",
+      "detail": {
+        "status": 200,
+        "healthy": true
+      }
+    },
+    {
+      "id": "official-v2-client-mcp-and-rest",
+      "status": "PASS",
+      "detail": {
+        "exitCode": 0,
+        "tools": [
+          {
+            "tool": "gst_validate_gstin",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "gst_search_taxpayer",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "gst_filing_status",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "pan_validate",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "pan_verify_name",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "pincode_lookup",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "pincode_search_place",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "pincode_check_address",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "ifsc_lookup",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "ifsc_search_branches",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "ifsc_validate",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "hsn_search",
+            "mcpError": false,
+            "restStatus": 200
+          },
+          {
+            "tool": "hsn_describe",
+            "mcpError": false,
+            "restStatus": 200
+          }
+        ]
+      }
+    },
+    {
+      "id": "logs-persisted",
+      "status": "PASS",
+      "detail": {
+        "status": 200,
+        "count": 26
+      }
+    },
+    {
+      "id": "statement-after-restart",
+      "status": "PASS",
+      "detail": {
+        "status": 200,
+        "bytes": 19509
+      }
+    },
+    {
+      "id": "real-bridge-five-reads-and-offline",
+      "status": "PASS",
+      "detail": {
+        "exitCode": 0,
+        "summary": "{\"ok\":true,\"operations\":5,\"connected\":true,\"offline\":true}\n"
+      }
+    }
+  ],
+  "scope": "Isolated fictional workspace; real production stop/start, API persistence/decryption, official v2 client, Tally fake-server bridge. Does not certify film persistence, exhaustive roles, quota or UI acceptance."
+}

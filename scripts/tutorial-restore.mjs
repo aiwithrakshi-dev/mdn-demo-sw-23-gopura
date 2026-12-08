@@ -1,0 +1,24 @@
+/*! Gopura · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+import { chromium } from '@playwright/test';
+import fs from 'node:fs/promises';
+const root='/home/ubuntu/gopura';
+const results=JSON.parse(await fs.readFile(root+'/tutorial/capture-results.json','utf8'));
+const browser=await chromium.launch({headless:true});
+const context=await browser.newContext({baseURL:'http://127.0.0.1:3000',viewport:{width:1440,height:934},colorScheme:'dark',reducedMotion:'reduce'});
+const page=await context.newPage();
+await page.goto('/login');
+await page.getByRole('button',{name:'Owner',exact:true}).click();
+await page.locator('input[type=password]').fill('Demo@12345');
+await page.getByRole('button',{name:'Sign in',exact:true}).click();
+await page.waitForURL('**/app');
+const api=await page.request.get('/api/v1/toolsets');const data=await api.json();
+const item=data.items.find(x=>x.slug===results.fixture.slug);
+if(!item)throw Error('Tutorial fixture not found');
+const response=await page.request.get(`/api/v1/toolsets/${item.id}/versions`);
+const versions=await response.json();
+await page.goto(`/app/toolsets/${item.id}`);
+await page.getByRole('heading',{name:'Version history'}).waitFor();
+await page.getByRole('button',{name:'Restore',exact:true}).first().waitFor({state:'visible',timeout:20000});
+console.log(JSON.stringify({toolsetId:item.id,versionHttp:response.status(),versionCount:versions.items?.length,restoreControls:await page.getByRole('button',{name:'Restore',exact:true}).count()}));
+await page.screenshot({path:root+'/tutorial/restore-diagnostic.png'});
+await browser.close();

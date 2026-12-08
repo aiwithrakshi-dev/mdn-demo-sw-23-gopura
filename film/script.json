@@ -1,0 +1,86 @@
+{
+  "_credit": "Gopura · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "title": "Gopura product film",
+  "fps": 30,
+  "targetDurationSeconds": { "min": 100, "max": 130 },
+  "voice": { "provider": "Manus", "format": "wav", "sampleRateHz": 48000, "style": "warm, confident Indian-English", "paceWordsPerMinute": 140 },
+  "pronunciation": { "Gopura": "go-pu-ra", "GSTIN": "G-S-T-I-N", "IFSC": "I-F-S-C", "HSN": "H-S-N", "DigiLocker": "DigiLocker", "Tally": "Tally", "IndiaMART": "IndiaMART", "ONDC": "O-N-D-C" },
+  "scenes": [
+    {
+      "id": "intro", "counter": "01 / 08", "type": "intro", "eyebrow": "MCP GATEWAY FOR INDIA",
+      "headline": "India's business tools for your AI agents.",
+      "subline": "One secure gateway for the rails your agents need.",
+      "chips": ["10 connectors · 30 tools", "One key, many toolsets", "Open data and simulated demo"],
+      "route": "/app", "clip": null,
+      "beats": [
+        { "id": "intro-01", "kind": "opening", "anchor": "intro", "onScreen": "Gopura", "narration": "Welcome to Gopura, the gateway that gives your AI agents India's business tools, behind one key." },
+        { "id": "intro-02", "kind": "headline", "anchor": "headline", "onScreen": "India's business tools for your AI agents.", "narration": "Connect ten business rails through one secure gateway, with toolsets shaped for each agent." },
+        { "id": "intro-03", "kind": "callout", "anchor": "callout", "onScreen": "Every call checked and logged · Secrets never leave the vault", "narration": "Every call is checked, while secrets stay inside the vault." }
+      ]
+    },
+    {
+      "id": "chapter-02", "counter": "02 / 08", "type": "chapter", "eyebrow": "ONE KEY, TEN RAILS", "headline": "India's business tools, ready for agents", "bullets": ["Open GSTIN, PAN, pincode, IFSC, and HSN data", "Simulated UPI, DigiLocker, Tally, IndiaMART, and ONDC", "Schemas, examples, modes, and a real Try it flow"], "highlight": { "title": "Open data and simulated, clearly badged", "subline": "Choose the right data mode before an agent calls." }, "route": "/app/catalog", "clip": "02-catalog.mp4",
+      "beats": [
+        { "id": "02-01", "kind": "bullet", "anchor": "bullet-1", "onScreen": "Open GSTIN, PAN, pincode, IFSC, and HSN data", "narration": "Start with open data for GSTIN, PAN, pincode, IFSC, and HSN lookups." },
+        { "id": "02-02", "kind": "bullet", "anchor": "bullet-2", "onScreen": "Simulated UPI, DigiLocker, Tally, IndiaMART, and ONDC", "narration": "Simulated connectors cover UPI, DigiLocker, Tally, IndiaMART, and ONDC, clearly badged." },
+        { "id": "02-03", "kind": "highlight", "anchor": "highlight", "onScreen": "Schemas, examples, modes, and a real Try it flow", "narration": "Browse a schema, try a tool, and see exactly what an agent can call." }
+      ]
+    },
+    {
+      "id": "chapter-03", "counter": "03 / 08", "type": "chapter", "eyebrow": "TOOLSETS", "headline": "Give each agent only what it needs", "bullets": ["Bundle only the tools an agent should see", "Expose a dedicated MCP endpoint per toolset", "Copy a ready client configuration in seconds"], "highlight": { "title": "Its own MCP endpoint", "subline": "Least privilege stays visible from setup to call." }, "route": "/app/toolsets", "clip": "03-toolsets.mp4",
+      "beats": [
+        { "id": "03-01", "kind": "bullet", "anchor": "bullet-1", "onScreen": "Bundle only the tools an agent should see", "narration": "Bundle only the tools an agent needs, instead of a crowded catalogue." },
+        { "id": "03-02", "kind": "bullet", "anchor": "bullet-2", "onScreen": "Expose a dedicated MCP endpoint per toolset", "narration": "Each toolset gets its own MCP endpoint, with writes off until allowed." },
+        { "id": "03-03", "kind": "highlight", "anchor": "highlight", "onScreen": "Its own MCP endpoint", "narration": "Copy the config and connect with a least-privilege boundary." }
+      ]
+    },
+    {
+      "id": "chapter-04", "counter": "04 / 08", "type": "chapter", "eyebrow": "KEYS & OAUTH", "headline": "Connect any MCP client safely", "bullets": ["Keys are scoped, expiring, and shown once", "OAuth consent binds a client to one toolset", "IP ranges, roles, and write scopes stay explicit"], "highlight": { "title": "Secrets shown once", "subline": "After that, only a masked prefix and last four remain." }, "route": "/app/keys", "clip": "04-keys-oauth.mp4",
+      "beats": [
+        { "id": "04-01", "kind": "bullet", "anchor": "bullet-1", "onScreen": "Keys are scoped, expiring, and shown once", "narration": "Create a scoped key, and see the secret only once." },
+        { "id": "04-02", "kind": "bullet", "anchor": "bullet-2", "onScreen": "OAuth consent binds a client to one toolset", "narration": "OAuth consent names the toolset and scopes before access." },
+        { "id": "04-03", "kind": "highlight", "anchor": "highlight", "onScreen": "Secrets shown once", "narration": "After that, the interface keeps only a masked prefix and last four." }
+      ]
+    },
+    {
+      "id": "chapter-05", "counter": "05 / 08", "type": "chapter", "eyebrow": "THE VAULT", "headline": "Credentials locked away", "bullets": ["AES-256-GCM envelope encryption per workspace", "Write-only connections with rotation history", "Tally bridge and DigiLocker consent stay scoped"], "highlight": { "title": "Encrypted, write-only, rotated", "subline": "The executor decrypts one credential for one upstream call." }, "route": "/app/connections", "clip": "05-vault.mp4",
+      "beats": [
+        { "id": "05-01", "kind": "bullet", "anchor": "bullet-1", "onScreen": "AES-256-GCM envelope encryption per workspace", "narration": "Workspace credentials use AES-256-GCM encryption and never return to the screen." },
+        { "id": "05-02", "kind": "bullet", "anchor": "bullet-2", "onScreen": "Write-only connections with rotation history", "narration": "Rotate a connection without exposing the old secret." },
+        { "id": "05-03", "kind": "highlight", "anchor": "highlight", "onScreen": "Encrypted, write-only, rotated", "narration": "The executor decrypts only the credential needed for one upstream call." }
+      ]
+    },
+    {
+      "id": "chapter-06", "counter": "06 / 08", "type": "chapter", "eyebrow": "EVERY CALL TRACED", "headline": "See each step of every call", "bullets": ["Authenticate, authorise, validate, and limit first", "Watch connector stages with latency and outcome", "Personal data is redacted before storage"], "highlight": { "title": "Personal data redacted", "subline": "Investigate failures without collecting another secret." }, "route": "/app/logs", "clip": "06-trace.mp4",
+      "beats": [
+        { "id": "06-01", "kind": "bullet", "anchor": "bullet-1", "onScreen": "Authenticate, authorise, validate, and limit first", "narration": "Before a connector runs, Gopura authenticates, authorises, validates, and checks limits." },
+        { "id": "06-02", "kind": "bullet", "anchor": "bullet-2", "onScreen": "Watch connector stages with latency and outcome", "narration": "The trace shows every stage, latency, and outcome." },
+        { "id": "06-03", "kind": "highlight", "anchor": "highlight", "onScreen": "Personal data redacted", "narration": "Personal data is redacted before logs and payloads are stored." }
+      ]
+    },
+    {
+      "id": "chapter-07", "counter": "07 / 08", "type": "chapter", "eyebrow": "LIMITS & USAGE", "headline": "Quotas, rate limits and metering", "bullets": ["Check workspace and key limits before work", "See units by tool, key, and end user", "Statements say exactly what usage means"], "highlight": { "title": "No surprises at month end", "subline": "Usage is metered in units; no payment is collected." }, "route": "/app/usage", "clip": "07-usage.mp4",
+      "beats": [
+        { "id": "07-01", "kind": "bullet", "anchor": "bullet-1", "onScreen": "Check workspace and key limits before work", "narration": "Workspace and key limits are checked before connector work begins." },
+        { "id": "07-02", "kind": "bullet", "anchor": "bullet-2", "onScreen": "See units by tool, key, and end user", "narration": "Track units by tool, key, and end user, including limited calls." },
+        { "id": "07-03", "kind": "highlight", "anchor": "highlight", "onScreen": "No surprises at month end", "narration": "Statements explain usage clearly, and no payment is collected." }
+      ]
+    },
+    {
+      "id": "chapter-08", "counter": "08 / 08", "type": "chapter", "eyebrow": "HEALTH & ALERTS", "headline": "Know before your agent breaks", "bullets": ["Circuit breakers surface upstream trouble", "Status shows latency, errors, and recovery", "Alerts and audit log keep decisions visible"], "highlight": { "title": "Circuit breakers and a status page", "subline": "See the problem, the response, and the recovery." }, "route": "/status", "clip": "08-health.mp4",
+      "beats": [
+        { "id": "08-01", "kind": "bullet", "anchor": "bullet-1", "onScreen": "Circuit breakers surface upstream trouble", "narration": "Circuit breakers surface an upstream problem before it becomes a silent failure." },
+        { "id": "08-02", "kind": "bullet", "anchor": "bullet-2", "onScreen": "Status shows latency, errors, and recovery", "narration": "Status shows latency, errors, and recovery as the connector returns." },
+        { "id": "08-03", "kind": "highlight", "anchor": "highlight", "onScreen": "Alerts and audit log keep decisions visible", "narration": "Alerts and the audit log keep each response visible." }
+      ]
+    },
+    {
+      "id": "outro", "counter": "", "type": "outro", "eyebrow": "", "headline": "One key.\nIndia's business rails.", "subline": "GST · PAN · Pincode · IFSC · HSN · UPI · DigiLocker · Tally · IndiaMART · ONDC", "route": null, "clip": null,
+      "beats": [
+        { "id": "outro-01", "kind": "tagline", "anchor": "tagline", "onScreen": "One key. India's business rails.", "narration": "One key brings India's rails to your AI agents." },
+        { "id": "outro-02", "kind": "credit", "anchor": "credit", "onScreen": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/", "narration": "Designed and developed by MyDesignNexus." },
+        { "id": "outro-03", "kind": "contact", "anchor": "contact", "onScreen": "WhatsApp Contact: +91 8861 241984 · Start Free Today", "narration": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today." }
+      ]
+    }
+  ]
+}
